@@ -826,6 +826,7 @@ test('Decision Snapshot autosaves, resumes, locks by keyboard, exports locally, 
   await page.locator('input[name="decisionAmendmentField"][value="coreBelief"]').check();
   await page.locator('[data-amendment-field="coreBelief"]').fill('Customers may value the workflow, but repeat use remains uncertain.');
   await page.getByRole('button', { name: 'Save visible update' }).click();
+  await page.locator('.amendment-history').getByText(/Before: Customers value the simpler ordering workflow/).waitFor();
   assert.match(await page.locator('.amendment-history').innerText(), /Before: Customers value the simpler ordering workflow/);
   assert.match(await page.locator('.amendment-history').innerText(), /After: Customers may value the workflow/);
 
