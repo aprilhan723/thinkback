@@ -1,0 +1,42 @@
+# Codex for Open Source Application Draft
+
+Status: prepared for maintainer review; **do not submit until every field below is confirmed by the maintainer**.
+
+Verified against the official [Codex for Open Source program page](https://developers.openai.com/community/codex-for-oss) and [application form](https://openai.com/form/codex-for-oss/) on 15 August 2026.
+
+## Identity and repository fields
+
+| Official field | Draft value | Review state |
+|---|---|---|
+| Last name | Han | Confirm spelling matches the ChatGPT account |
+| First name | Shiyeon | Confirm spelling matches the ChatGPT account |
+| Email | `[ChatGPT account email]` | Required; maintainer must supply privately |
+| GitHub username | `aprilhan723` | Confirmed public |
+| GitHub repository URL | `https://github.com/aprilhan723/thinkback` | Confirmed public |
+| Role | Primary maintainer | Confirmed by repository ownership and write access |
+| Interests | Codex Security; API credits for the project | Confirm both selections |
+| OpenAI organization ID | `[OpenAI organization ID]` | Required; maintainer must confirm from Platform settings |
+
+## Why is this repository a fit? — 494/500 characters
+
+> ThinkBack is a new MIT-licensed, local-first decision-learning journal. It preserves immutable reasoning snapshots and separates process review from outcomes while keeping authored records in the browser. I am the primary maintainer. The project currently has 0 stars and 0 forks, so I am not claiming adoption; I am applying because its privacy, accessibility, offline, and append-only integrity work creates a demanding OSS maintenance case. Evidence: https://github.com/aprilhan723/thinkback
+
+## How will API credits be used? — 496/500 characters
+
+> I would use API credits only for OSS maintenance: structured PR review against privacy and immutability invariants; issue triage that turns voluntary beta reports into reproducible cases; release-note and changelog checks; accessibility regression analysis; and redacted security/threat-model review. Automations would use public code and maintainer-authored metadata, never private decision records, exports, analytics, or hidden telemetry. Human review would gate every issue, fix, and release.
+
+## Anything else? — 453/500 characters
+
+> ThinkBack is early: 0 stars, 0 forks, and no claimed users yet. Evidence includes a public demo, threat model, request ledger, 136 Node tests, 3 PWA tests, 14 browser E2E tests, CI, Git deployment, a tested rollback, and a privacy-safe feedback funnel. Codex has supported repository audit, scoped implementation, verification, deployment, and maintainer docs. Case study: https://github.com/aprilhan723/thinkback/blob/main/docs/MAINTAINER_CASE_STUDY.md
+
+## Submission gate
+
+Before submitting:
+
+1. confirm the legal/account spelling of the maintainer's name;
+2. enter the exact email registered to the ChatGPT account;
+3. enter the correct OpenAI organization ID from Platform settings;
+4. recheck live GitHub stars, forks, releases, and genuine beta evidence;
+5. recount all three narrative answers against the current form limits;
+6. review the exact final answers with the maintainer; and
+7. submit only after the maintainer explicitly approves those exact answers.

@@ -93,6 +93,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the repository `AGENTS.md`. Product,
 
 Trying the public beta? Use the [privacy-safe beta feedback form](https://github.com/aprilhan723/thinkback/issues/new?template=public_beta_feedback.yml) and test with fictional or fully redacted data only.
 
+Maintainers and prospective contributors can read the [public beta testing guide](docs/BETA_TESTING.md) and the evidence-linked [maintainer case study](docs/MAINTAINER_CASE_STUDY.md).
+
 Security reports involving private decision data should follow [SECURITY.md](SECURITY.md), not a public issue.
 
 ## License
