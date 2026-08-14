@@ -50,7 +50,16 @@ Local release-candidate result on 2026-08-14:
 - Chromium end-to-end: 14 passed, 0 failed, 0 skipped.
 - Known release-test exceptions: none.
 
-The exact release commit and CI run URL are appended after publication. A skipped browser test is not a pass.
+The exact release commit and CI run URL are recorded below. A skipped browser test is not a pass.
+
+## Publication record
+
+- Public repository: <https://github.com/aprilhan723/thinkback>
+- Tagged public-beta release: <https://github.com/aprilhan723/thinkback/releases/tag/v0.2.0>
+- Tagged release commit: `6fc878c725f07260e0373a07a87021a2ebacd37a`
+- CI-green publication follow-up commit: `5d560c2406c30c489fb955a3f6a3fbbc443b41a4`
+- Passing GitHub Actions release gate: <https://github.com/aprilhan723/thinkback/actions/runs/31812197154>
+- Published: 2026-08-15 KST
 
 ## Hosted-app boundary
 
