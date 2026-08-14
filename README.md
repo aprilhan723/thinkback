@@ -34,6 +34,8 @@ Open `http://localhost:4173`. The 5-minute fictional walkthrough is available fr
 
 After one successful online load, the versioned service worker can cold-start the static shell offline. It caches only public application assets; user records remain in IndexedDB/localStorage and are never placed in the asset cache.
 
+The hosted build and rollback procedure are documented in [Hosted Deployment Runbook](docs/DEPLOYMENT.md). A production URL will be linked here only after its preview, headers, request inventory, and offline behavior have been verified.
+
 ## Verify the project
 
 ```bash

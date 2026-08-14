@@ -29,3 +29,7 @@ These operations do not make a network request:
 ## Change rule
 
 Any new request is a release blocker until this ledger records its origin, trigger, method, exact field inventory, consent copy, provider retention expectations, refusal/offline behavior, retry/cancellation behavior, and automated tests.
+
+## Hosted deployment note
+
+The version-controlled Vercel configuration builds an allowlisted static `site/` artifact and adds restrictive response headers. A preview or production host can observe ordinary static-request metadata such as IP address, user agent, requested public path, and request time. The application sends no authored record, derived profile, record count, local identifier, or error payload to the host. Provider-specific production evidence is recorded only after a hosted preview has been verified.
