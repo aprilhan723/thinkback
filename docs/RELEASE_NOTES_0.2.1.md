@@ -1,6 +1,6 @@
 # ThinkBack 0.2.1 Release Notes
 
-Status: release candidate; the local release gate passed, while publication and production deployment are not claimed until the linked commit, CI, and hosted build are verified.
+Status: released and deployed on 15 August 2026.
 
 ## Why this maintenance release exists
 
@@ -32,7 +32,10 @@ Five real testers voluntarily told the maintainer that they completed the fictio
 ## Verification
 
 - Full release gate passed on 15 August 2026: TypeScript checks and build, 136 Node tests, 3 focused PWA/hosted-header tests, and 14 Chromium E2E tests completed with zero failures or skips.
-- Production deployment: pending merge and hosted verification.
+- GitHub CI run 17 passed for pull request #7, which was squash-merged as commit `92554b11ff48dbc0e23f46f98c9f883dabf2de0b`.
+- Production deployment `dpl_H32uNQhdnmci9xeRjtpL9FfoPoEq` reached `READY` and serves [thinkback-eight.vercel.app](https://thinkback-eight.vercel.app).
+- A fresh 320px Chromium production pass returned HTTP 200 with zero console/page errors, no horizontal overflow, only the production origin requested, a visible two-column navigator, draft preservation through browser history, Command/Ctrl+Enter submission, and a successful offline reload from `thinkback-shell-v0.2.1`.
+- The production deployment error/fatal log scan returned no entries in the first post-deploy hour.
 - Known manual limit: automated Chromium checks cannot reproduce the exact iOS virtual-keyboard viewport. The safe-area/sticky-control mitigation is covered structurally, but an iPhone retest remains useful.
 
 ## Privacy and data compatibility
