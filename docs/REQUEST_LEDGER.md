@@ -30,6 +30,8 @@ These operations do not make a network request:
 
 Any new request is a release blocker until this ledger records its origin, trigger, method, exact field inventory, consent copy, provider retention expectations, refusal/offline behavior, retry/cancellation behavior, and automated tests.
 
-## Hosted deployment note
+## Hosted deployment
 
-The version-controlled Vercel configuration builds an allowlisted static `site/` artifact and adds restrictive response headers. A preview or production host can observe ordinary static-request metadata such as IP address, user agent, requested public path, and request time. The application sends no authored record, derived profile, record count, local identifier, or error payload to the host. Provider-specific production evidence is recorded only after a hosted preview has been verified.
+The public beta is served from `https://thinkback-eight.vercel.app` by Vercel. The version-controlled configuration builds an allowlisted static `site/` artifact and adds restrictive response headers. Vercel can observe ordinary static-request metadata such as IP address, user agent, requested public path, and request time. The application sends no authored record, derived profile, record count, local identifier, or error payload to the host.
+
+Production verification on 2026-08-15 observed 56 application requests, all to the same public-beta origin. Chromium reported zero unexpected origins, console errors, and page errors; the service worker activated and served the fictional walkthrough after a cold offline reload. No analytics, telemetry, session replay, crash reporter, external AI, market-data request, broker request, or user-entered URL fetch is present.

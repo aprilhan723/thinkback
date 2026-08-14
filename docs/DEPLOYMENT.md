@@ -4,6 +4,16 @@ ThinkBack is a static, local-first application. The hosted build delivers public
 
 The hosting provider still receives ordinary request metadata needed to deliver those assets, such as IP address, user agent, requested path, and request time. ThinkBack does not add analytics, telemetry, session replay, external AI, or error-reporting scripts.
 
+## Current public beta
+
+- URL: <https://thinkback-eight.vercel.app>
+- Provider: Vercel static hosting
+- Deployment: `dpl_BbYYPa95fZBq1LKjaM3Qh1q2MGPv`
+- Runtime source commit: `6a8f117`
+- Published: 2026-08-15 KST
+
+Vercel automatically assigned the new project's first deployment to the production target. Before public approval, the deployed artifact was verified as `READY`; required response headers returned over HTTPS; the landing page and fictional Mellow Cup walkthrough rendered in Chromium; the service worker activated; a cold offline reload succeeded; and the browser recorded zero console errors, page errors, or unexpected request origins. The maintainer approved keeping the verified deployment as the public beta on 2026-08-15 KST.
+
 ## Reproducible build
 
 Requirements: Node.js 22+ and the pinned pnpm version in `package.json`.
@@ -28,6 +38,8 @@ Before a production promotion:
 5. Verify the hosted response includes the headers declared in `vercel.json`, including CSP with `frame-ancestors 'none'`, Referrer Policy, Permissions Policy, MIME protection, frame protection, and revalidation cache policy.
 6. Confirm the browser request inventory contains only same-origin public assets.
 7. Promote the already verified preview; do not rebuild a different artifact for production.
+
+For the first deployment only, Vercel may assign the production target automatically when no prior production deployment exists. Treat that address as unapproved until the same verification gate passes and the maintainer explicitly approves public use.
 
 ## Production and rollback
 

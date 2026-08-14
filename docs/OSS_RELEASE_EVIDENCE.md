@@ -63,4 +63,14 @@ The exact release commit and CI run URL are recorded below. A skipped browser te
 
 ## Hosted-app boundary
 
-This evidence approves a public **source** release after the checks above pass. A public hosted deployment additionally requires HTTPS and host-level Referrer-Policy, Permissions-Policy, X-Content-Type-Options, frame protection, cache-control, and rollback verification because those headers cannot all be enforced by static HTML.
+The public beta is available at <https://thinkback-eight.vercel.app>. Deployment `dpl_BbYYPa95fZBq1LKjaM3Qh1q2MGPv`, built from runtime source commit `6a8f117`, was verified on 2026-08-15 KST before maintainer approval.
+
+- HTTPS and HSTS: passed.
+- Host-level CSP with `frame-ancestors 'none'`: passed.
+- Referrer Policy, Permissions Policy, MIME protection, frame protection, same-origin policies, and cache revalidation: passed.
+- Chromium landing page and fictional Mellow Cup walkthrough: passed.
+- Service-worker activation and cold offline reload: passed.
+- Console errors, page errors, and unexpected request origins: zero.
+- Vercel runtime errors after deployment: zero.
+
+The deployment and rollback procedure is recorded in `docs/DEPLOYMENT.md`.

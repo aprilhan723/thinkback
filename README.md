@@ -7,6 +7,10 @@ It does **not** provide stock picks, buy/sell/hold recommendations, price target
 [![CI](https://github.com/aprilhan723/thinkback/actions/workflows/ci.yml/badge.svg)](https://github.com/aprilhan723/thinkback/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
 
+## Try the hosted beta
+
+[Open ThinkBack](https://thinkback-eight.vercel.app) and start with the 5-minute fictional walkthrough. Anything you choose to enter is stored in that browser, so avoid shared devices and export before clearing browser data. The host receives ordinary static-request metadata, but ThinkBack adds no analytics, telemetry, account, or authored-record upload.
+
 ## Why this is different
 
 Most investment journals begin with positions and returns. ThinkBack begins with the quality and provenance of the reasoning:
@@ -34,7 +38,7 @@ Open `http://localhost:4173`. The 5-minute fictional walkthrough is available fr
 
 After one successful online load, the versioned service worker can cold-start the static shell offline. It caches only public application assets; user records remain in IndexedDB/localStorage and are never placed in the asset cache.
 
-The hosted build and rollback procedure are documented in [Hosted Deployment Runbook](docs/DEPLOYMENT.md). A production URL will be linked here only after its preview, headers, request inventory, and offline behavior have been verified.
+The hosted build and rollback procedure are documented in [Hosted Deployment Runbook](docs/DEPLOYMENT.md). The public beta's headers, request inventory, fictional walkthrough, and cold offline restart have been verified.
 
 ## Verify the project
 
