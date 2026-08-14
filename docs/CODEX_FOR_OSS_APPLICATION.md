@@ -21,6 +21,10 @@ Verified against the official [Codex for Open Source program page](https://devel
 
 > ThinkBack is a new MIT-licensed, local-first decision-learning journal. It preserves immutable reasoning snapshots and separates process review from outcomes while keeping authored records in the browser. I am the primary maintainer. The project currently has 0 stars and 0 forks, so I am not claiming adoption; I am applying because its privacy, accessibility, offline, and append-only integrity work creates a demanding OSS maintenance case. Evidence: https://github.com/aprilhan723/thinkback
 
+## Why does the project need Codex Security? — 489/500 characters
+
+> ThinkBack’s value depends on preserving immutable reasoning snapshots while safely importing, exporting, and rendering user-authored records in a local-first browser app. Codex Security would help review public code for injection, unsafe DOM rendering, dependency risk, storage-boundary mistakes, and ways append-only integrity could be bypassed. Findings would be reproduced and human-reviewed before any fix; access would not inspect private user records or justify a security guarantee.
+
 ## How will API credits be used? — 496/500 characters
 
 > I would use API credits only for OSS maintenance: structured PR review against privacy and immutability invariants; issue triage that turns voluntary beta reports into reproducible cases; release-note and changelog checks; accessibility regression analysis; and redacted security/threat-model review. Automations would use public code and maintainer-authored metadata, never private decision records, exports, analytics, or hidden telemetry. Human review would gate every issue, fix, and release.
@@ -37,6 +41,6 @@ Before submitting:
 2. enter the exact email registered to the ChatGPT account;
 3. enter the correct OpenAI organization ID from Platform settings;
 4. recheck live GitHub stars, forks, releases, and genuine beta evidence;
-5. recount all three narrative answers against the current form limits;
+5. recount all four narrative answers against the current form limits;
 6. review the exact final answers with the maintainer; and
 7. submit only after the maintainer explicitly approves those exact answers.

@@ -13,7 +13,7 @@ test("Codex for OSS narrative answers stay within the official 500-character lim
     .filter((line) => line.startsWith("> "))
     .map((line) => line.slice(2));
 
-  assert.equal(answers.length, 3);
+  assert.equal(answers.length, 4);
   for (const answer of answers) {
     assert.ok(answer.length <= 500, `application answer is ${answer.length} characters`);
   }
