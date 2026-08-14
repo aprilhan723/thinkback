@@ -29,9 +29,9 @@ Verified against the official [Codex for Open Source program page](https://devel
 
 > I would use API credits only for OSS maintenance: structured PR review against privacy and immutability invariants; issue triage that turns voluntary beta reports into reproducible cases; release-note and changelog checks; accessibility regression analysis; and redacted security/threat-model review. Automations would use public code and maintainer-authored metadata, never private decision records, exports, analytics, or hidden telemetry. Human review would gate every issue, fix, and release.
 
-## Anything else? — 453/500 characters
+## Anything else? — 499/500 characters
 
-> ThinkBack is early: 0 stars, 0 forks, and no claimed users yet. Evidence includes a public demo, threat model, request ledger, 136 Node tests, 3 PWA tests, 14 browser E2E tests, CI, Git deployment, a tested rollback, and a privacy-safe feedback funnel. Codex has supported repository audit, scoped implementation, verification, deployment, and maintainer docs. Case study: https://github.com/aprilhan723/thinkback/blob/main/docs/MAINTAINER_CASE_STUDY.md
+> ThinkBack is early: 0 stars and 0 forks. Five real testers voluntarily reported completing its fictional walkthrough; these reports were maintainer-relayed, not analytics-derived. Evidence includes a public demo, threat model, request ledger, 136 Node, 3 PWA, and 14 browser tests, CI, a tested rollback, and a privacy-safe feedback funnel. Codex supported audit, fixes, verification, deployment, and docs. Case study: https://github.com/aprilhan723/thinkback/blob/main/docs/MAINTAINER_CASE_STUDY.md
 
 ## Submission gate
 

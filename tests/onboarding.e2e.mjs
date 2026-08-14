@@ -471,7 +471,10 @@ test('Practice Mode completes by keyboard at mobile width, resumes drafts, and s
 
   const interpretation = page.getByRole('heading', { name: 'One possible interpretation' });
   assert.equal(await interpretation.isHidden(), true);
+  assert.equal(await page.locator('#practiceProgressBar').getAttribute('value'), '1');
+  assert.equal(await page.locator('#practiceStepNavigation').evaluate((element) => getComputedStyle(element).gridTemplateColumns.split(' ').length), 2);
   const answer = page.getByRole('textbox', { name: 'Your response' });
+  assert.equal(await answer.getAttribute('placeholder'), null);
   await answer.focus();
   await page.keyboard.type('Membership payments provide recurring revenue.');
   await page.locator('#practiceSaveStatus').getByText('Saved in this browser.', { exact: true }).waitFor();
@@ -482,8 +485,15 @@ test('Practice Mode completes by keyboard at mobile width, resumes drafts, and s
   assert.equal(await page.getByRole('textbox', { name: 'Your response' }).inputValue(), 'Membership payments provide recurring revenue.');
   assert.equal(await page.getByText('Question 1 of 6', { exact: true }).isVisible(), true);
 
-  await page.getByRole('button', { name: 'Save answer and compare' }).focus();
-  await page.keyboard.press('Enter');
+  await answer.fill('A draft preserved while using browser Back.');
+  await page.evaluate(() => { location.hash = '#today'; });
+  await page.getByRole('heading', { name: /Good (morning|afternoon|evening)/ }).waitFor();
+  await page.goBack();
+  await page.getByRole('heading', { name: 'Mellow Cup', exact: true }).waitFor();
+  assert.equal(await page.getByRole('textbox', { name: 'Your response' }).inputValue(), 'A draft preserved while using browser Back.');
+
+  await page.getByRole('textbox', { name: 'Your response' }).focus();
+  await page.keyboard.press('Control+Enter');
   await interpretation.waitFor();
   assert.equal(await page.evaluate(() => document.activeElement?.id), 'practiceInterpretationTitle');
   const understandingRadar = page.locator('.practice-radar-item').filter({ hasText: 'Understanding' });
@@ -504,6 +514,7 @@ test('Practice Mode completes by keyboard at mobile width, resumes drafts, and s
   }
 
   await page.getByRole('heading', { name: 'Your full reasoning is recorded.' }).waitFor();
+  assert.equal(await page.locator('#practiceProgressBar').getAttribute('value'), '6');
   assert.equal((await page.locator('#practiceCaseStatus').textContent()).trim(), 'Completed · 6 of 6 questions recorded');
   assert.equal(await page.getByText('Not part of this practice case', { exact: true }).count(), 2);
 

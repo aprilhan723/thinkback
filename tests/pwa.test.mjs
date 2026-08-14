@@ -20,6 +20,7 @@ test('manifest is installable, local, and points to a real icon', async () => {
 
 test('service worker precaches every declared shell file and excludes user-record stores', async () => {
   const source = await readFile(resolve(root, 'service-worker.js'), 'utf8');
+  assert.match(source, /thinkback-shell-v0\.2\.1/);
   const shellMatch = source.match(/const SHELL_URLS = (\[[\s\S]*?\]);/);
   assert.ok(shellMatch);
   const shellUrls = JSON.parse(shellMatch[1]);

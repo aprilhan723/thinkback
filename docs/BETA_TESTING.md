@@ -1,6 +1,8 @@
 # Public Beta Testing Guide
 
-Status: round 1 outreach is open; no invitation, participant, completion, or result is counted until a real person receives an invitation or voluntarily reports feedback.
+Status: round 1 reports received and triaged on 15 August 2026. Five real testers voluntarily reported completing the fictional walkthrough; these are maintainer-relayed reports, not independently observed or analytics-derived completions.
+
+The standing evidence rule remains unchanged: no invitation, participant, completion, or result is counted until a real person receives an invitation or voluntarily reports feedback.
 
 ## Goal
 
@@ -54,3 +56,11 @@ Round 1 is complete only when all of the following are true:
 - every received observation has a reproducibility status;
 - accepted fixes, if any, have scoped issues and tests; and
 - no completion, reaction, testimonial, or adoption claim is inferred or fabricated.
+
+## Round 1 result
+
+Five testers voluntarily reported completing the Mellow Cup walkthrough: three mobile testers (iPhone 15 Pro/Safari, Galaxy S23/Chrome Mobile, and iPhone 13 mini) and two desktop testers (MacBook Air/Chrome and Windows/Edge). Three reports were in Korean and two in English. No names or contact details are published.
+
+The reports identified four accepted usability improvements: reduce the distance between the prompt and answer on mobile, keep Practice controls reachable near the mobile safe area, make six-step progress more explicit, and preserve in-progress answers across immediate browser history navigation. The maintenance change also adds Command/Ctrl+Enter submission, a visible saving state, and more mobile spacing. A reported placeholder concern was not reproduced because the current Practice answer field has no placeholder.
+
+Evidence boundary: the maintainer relayed all five reports. ThinkBack has no analytics or completion tracking, and the maintainer did not independently observe the sessions. These reports support usability triage; they are not adoption, retention, performance, or testimonial evidence. See [beta tracking issue #3](https://github.com/aprilhan723/thinkback/issues/3) and [maintenance issue #6](https://github.com/aprilhan723/thinkback/issues/6).

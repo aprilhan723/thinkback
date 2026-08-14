@@ -85,7 +85,7 @@ Start with [Product Spec](docs/PRODUCT_SPEC.md), [Domain Model](docs/DOMAIN_MODE
 
 ## Current scope
 
-Version 0.2.0 is a public beta focused on the complete Starter Mode loop. Deep Mode, background reminders, live market data, broker connections, and external AI are intentionally unavailable. General financial outcomes are not used to grade skill or luck.
+Version 0.2.1 is a public-beta maintenance update focused on the complete Starter Mode loop and a clearer mobile/keyboard Practice flow. Deep Mode, background reminders, live market data, broker connections, and external AI are intentionally unavailable. General financial outcomes are not used to grade skill or luck. See the [changelog](CHANGELOG.md) for release details.
 
 ## Contributing
 

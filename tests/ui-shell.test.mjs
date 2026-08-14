@@ -242,7 +242,9 @@ test('Practice Mode exposes the complete accessible fictional-case workflow', ()
   assert.match(html, /id="practiceWorkspace"[^>]+aria-labelledby="practiceCaseTitle"[^>]+hidden/);
   assert.match(html, /<form id="practiceQuestionForm" novalidate>/);
   assert.match(html, /<label class="practice-answer-label" for="practiceAnswer"/);
-  assert.match(html, /id="practiceAnswer"[^>]+aria-describedby="practiceQuestionHelper practiceSaveStatus"[^>]+aria-errormessage="practiceAnswerError"/);
+  assert.match(html, /id="practiceProgressBar"[^>]+max="6"[^>]+aria-labelledby="practiceStepProgress"/);
+  assert.match(html, /id="practiceAnswer"[^>]+aria-describedby="practiceQuestionHelper practiceKeyboardHint practiceSaveStatus"[^>]+aria-errormessage="practiceAnswerError"/);
+  assert.doesNotMatch(html.match(/<textarea id="practiceAnswer"[^>]*>/)?.[0] ?? '', /placeholder=/);
   assert.match(html, /id="practiceInterpretation"[^>]+aria-labelledby="practiceInterpretationTitle"[^>]+hidden/);
   assert.match(html, /id="practiceSaveStatus"[^>]+role="status"[^>]+aria-live="polite"/);
   assert.match(html, /id="practiceRecovery"[^>]+role="region"[^>]+aria-labelledby="practiceRecoveryTitle"[^>]+hidden/);
@@ -251,11 +253,15 @@ test('Practice Mode exposes the complete accessible fictional-case workflow', ()
   assert.match(html, /id="practiceRadarTopZone"[^>]+aria-labelledby="practiceRadarTopZoneTitle"[^>]+hidden/);
   assert.match(html, /<details[^>]+id="practiceRadarOtherZones"[^>]+hidden>/);
   assert.match(html, /id="practiceRadarQuestion"/);
+  assert.ok(html.indexOf('class="practice-question-panel"') < html.indexOf('class="practice-radar"'));
   assert.match(script, /createElement\("details", "practice-source-card"\)/);
   assert.match(script, /summary\.append\(/);
   assert.match(script, /summary\.setAttribute\("aria-expanded", String\(details\.open\)\)/);
   assert.match(script, /button\.setAttribute\("aria-current", "step"\)/);
   assert.match(script, /practiceInterpretationTitle'\)\.focus\(\)/);
+  assert.match(script, /practiceQuestionForm'\)\.requestSubmit\(\)/);
+  assert.match(script, /form\.setAttribute\("aria-busy", "true"\)/);
+  assert.match(script, /addEventListener\("pagehide", \(\) => \{ void flushPracticeAutosave\(\); \}\)/);
   assert.match(script, /practiceRiskRadarView\(progress\)/);
   assert.match(script, /practiceRadarTopZoneReasons/);
 });
@@ -282,6 +288,8 @@ test('Practice Mode has narrow-screen reflow, visible focus, and non-color statu
   assert.match(css, /@media \(max-width: 42rem\)[\s\S]+\.practice-case-grid,[\s\S]+\.practice-question-panel \{ grid-template-columns: 1fr; \}/);
   assert.match(css, /\.practice-workspace-heading \{ grid-template-columns: 1fr; \}/);
   assert.match(css, /\.practice-question-actions \.button \{ width: 100%; \}/);
+  assert.match(css, /#practiceStepNavigation \{ grid-template-columns: repeat\(2, minmax\(0, 1fr\)\)/);
+  assert.match(css, /\.practice-question-actions \{ position: sticky;[\s\S]+env\(safe-area-inset-bottom\)/);
   assert.match(css, /\.practice-radar-status/);
   assert.match(script, /message\(`practice\.radar\.status\.\$\{result\.status\}`\)/);
   const autosaveFunction = script.match(/function schedulePracticeAutosave\(\) \{[\s\S]+?\n\}/)?.[0] ?? '';
