@@ -28,3 +28,19 @@ test('service worker precaches every declared shell file and excludes user-recor
   assert.doesNotMatch(source, /https?:\/\//);
   assert.match(source, /request\.mode === "navigate"/);
 });
+
+test('hosted deployment is reproducible and sends the required privacy and security headers', async () => {
+  const vercel = JSON.parse(await readFile(resolve(root, 'vercel.json'), 'utf8'));
+  assert.equal(vercel.buildCommand, 'pnpm run build:site');
+  assert.equal(vercel.outputDirectory, 'site');
+
+  const catchAll = vercel.headers.find(({ source }) => source === '/(.*)');
+  assert.ok(catchAll);
+  const headers = new Map(catchAll.headers.map(({ key, value }) => [key.toLowerCase(), value]));
+  assert.match(headers.get('content-security-policy'), /frame-ancestors 'none'/);
+  assert.equal(headers.get('referrer-policy'), 'no-referrer');
+  assert.match(headers.get('permissions-policy'), /camera=\(\)/);
+  assert.equal(headers.get('x-content-type-options'), 'nosniff');
+  assert.equal(headers.get('x-frame-options'), 'DENY');
+  assert.equal(headers.get('cache-control'), 'public, max-age=0, must-revalidate');
+});

@@ -1,5 +1,6 @@
 node_modules/
 dist/
+site/
 outputs/
 .env
 .env.*
@@ -7,3 +8,4 @@ outputs/
 playwright-report/
 test-results/
 .DS_Store
+.vercel/
