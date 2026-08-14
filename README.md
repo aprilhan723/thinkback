@@ -91,6 +91,8 @@ Version 0.2.0 is a public beta focused on the complete Starter Mode loop. Deep M
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) and the repository `AGENTS.md`. Product, privacy, immutability, and accessibility invariants are release requirements, not optional style preferences.
 
+Trying the public beta? Use the [privacy-safe beta feedback form](https://github.com/aprilhan723/thinkback/issues/new?template=public_beta_feedback.yml) and test with fictional or fully redacted data only.
+
 Security reports involving private decision data should follow [SECURITY.md](SECURITY.md), not a public issue.
 
 ## License

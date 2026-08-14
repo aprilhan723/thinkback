@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Public beta feedback
+    url: https://github.com/aprilhan723/thinkback/issues/new?template=public_beta_feedback.yml
+    about: Share usability, accessibility, offline, or bug observations using fictional or fully redacted data.
   - name: Private security report
     url: https://github.com/aprilhan723/thinkback/security/advisories/new
     about: Report vulnerabilities without exposing private records.
