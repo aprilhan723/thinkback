@@ -1,0 +1,77 @@
+name: Public beta feedback
+description: Share usability, accessibility, offline, or bug observations using fictional or fully redacted data.
+title: "[Beta feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying ThinkBack's public beta.
+
+        This issue will be public. **Do not paste or attach real decisions, ThinkBack exports, account data, personal or financial information, API keys, passwords, tokens, or other secrets.** Use the bundled fictional walkthrough whenever possible. Report security or privacy vulnerabilities through the private security advisory link instead.
+  - type: dropdown
+    id: test_path
+    attributes:
+      label: What did you try?
+      description: Choose the closest privacy-safe path.
+      options:
+        - 5-minute Mellow Cup fictional walkthrough
+        - Another bundled fictional practice case
+        - App navigation or settings without entering personal data
+        - Other fictional or fully redacted test
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short summary
+      description: Describe the main observation without including private records.
+      placeholder: I expected ... but ...
+    validations:
+      required: true
+  - type: textarea
+    id: usability
+    attributes:
+      label: Usability observation
+      description: What was clear, confusing, slow, or difficult to discover?
+      placeholder: Leave blank if this feedback is not about usability.
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility observation
+      description: Include keyboard, focus, screen reader, zoom/reflow, contrast, reduced-motion, or touch-target details when relevant.
+      placeholder: Leave blank if this feedback is not about accessibility.
+  - type: textarea
+    id: offline
+    attributes:
+      label: Offline or installability observation
+      description: Describe offline reload, installation, service-worker, or reconnect behavior when relevant.
+      placeholder: Leave blank if this feedback is not about offline use or installation.
+  - type: textarea
+    id: bug
+    attributes:
+      label: Bug or unexpected behavior
+      description: Give privacy-safe reproduction steps, expected behavior, and actual behavior.
+      placeholder: Leave blank if you did not encounter a bug.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, operating system, and device type
+      placeholder: Firefox 128, macOS 15, laptop
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional privacy-safe context
+      description: Screenshots are optional. Crop or redact names, tabs, filenames, URLs, and any identifying or financial details before attaching.
+  - type: checkboxes
+    id: privacy_confirmation
+    attributes:
+      label: Required privacy confirmation
+      options:
+        - label: I used only bundled fictional content or fully redacted test data.
+          required: true
+        - label: I did not include real decisions, ThinkBack exports, account data, personal or financial information, or secrets.
+          required: true
+        - label: I understand this report and its attachments will be public.
+          required: true
