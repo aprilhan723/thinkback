@@ -2,7 +2,7 @@
 
 All notable ThinkBack changes are recorded here.
 
-## [0.2.1] - Unreleased
+## [0.2.1] - 2026-08-15
 
 ### Changed
 
