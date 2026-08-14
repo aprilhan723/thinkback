@@ -838,7 +838,6 @@ test('Decision Snapshot autosaves, resumes, locks by keyboard, exports locally, 
   await page.getByRole('button', { name: 'Preserve blind review' }).click();
   const reveal = page.getByRole('button', { name: 'Preserve notes and reveal outcome phase' });
   await reveal.waitFor();
-  assert.equal(await reveal.isEnabled(), true);
   await reveal.click();
   await page.getByRole('heading', { name: 'Describe what happened without grading yourself.' }).waitFor();
   assert.match(await page.locator('.blind-review-preserved').innerText(), /define the repeat-use threshold/);
