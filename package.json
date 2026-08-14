@@ -1,0 +1,27 @@
+{
+  "name": "thinkback-decision-journal",
+  "version": "0.2.0",
+  "description": "A private, local-first decision-learning journal for preserving and reviewing investment reasoning without stock picks.",
+  "license": "MIT",
+  "repository": "github:aprilhan723/thinkback",
+  "homepage": "https://github.com/aprilhan723/thinkback#readme",
+  "bugs": "https://github.com/aprilhan723/thinkback/issues",
+  "keywords": ["decision-journal", "local-first", "privacy", "investment-education", "offline-first"],
+  "engines": { "node": ">=22" },
+  "type": "module",
+  "packageManager": "pnpm@11.16.0",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "test": "pnpm run build && node --test tests/*.test.mjs",
+    "test:pwa": "pnpm run build && node --test tests/pwa.test.mjs",
+    "install:e2e": "PLAYWRIGHT_BROWSERS_PATH=node_modules/.cache/ms-playwright playwright install chromium",
+    "test:e2e": "pnpm run build && PLAYWRIGHT_BROWSERS_PATH=node_modules/.cache/ms-playwright node --test tests/*.e2e.mjs",
+    "check": "pnpm run typecheck && pnpm run test && pnpm run test:pwa && pnpm run test:e2e"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.5",
+    "playwright": "1.62.0",
+    "typescript": "7.0.2"
+  }
+}

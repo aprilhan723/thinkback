@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "ThinkBack",
+  "short_name": "ThinkBack",
+  "description": "A private, local-first tool for learning from investment decisions without stock picks or pressure to trade.",
+  "lang": "en-US",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#f7f3ec",
+  "categories": ["education", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "icons/thinkback-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Practice", "url": "./#practice", "description": "Open a fictional practice case" },
+    { "name": "Today", "url": "./#today", "description": "Open the local decision-learning dashboard" }
+  ]
+}

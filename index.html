@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
+  <meta name="description" content="" />
+  <meta name="theme-color" content="" />
+  <title></title>
+  <link rel="icon" href="data:," />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="modulepreload" href="dist/index.js" />
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" id="skipLink" href="#publicHomeTitle" data-i18n="a11y.skip"></a>
+
+  <header class="public-header" id="publicHeader">
+    <a class="brand" href="#home" data-route-link data-i18n-aria-label="brand.home"><span data-product-name></span><span class="brand-mark" aria-hidden="true">°</span></a>
+    <nav class="public-nav" data-i18n-aria-label="nav.public.label">
+      <a href="#home" data-route-link data-public-nav="home" data-i18n="nav.home"></a>
+      <a href="#privacy" data-route-link data-public-nav="privacy" data-i18n="nav.privacy"></a>
+      <a href="#how-it-works" data-route-link data-public-nav="how-it-works" data-i18n="nav.how"></a>
+    </nav>
+    <a class="button button-secondary public-app-link" href="#today" data-route-link data-i18n="nav.openApp"></a>
+  </header>
+
+  <main class="public-main" id="publicMain" tabindex="-1">
+    <section class="public-route landing-page" data-route="home" aria-labelledby="publicHomeTitle">
+      <div class="hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="landing.eyebrow"></p>
+          <h1 id="publicHomeTitle" tabindex="-1" data-i18n="landing.heading"></h1>
+          <p class="hero-body" data-i18n="landing.body"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#profile" data-route-link data-i18n="landing.primary"></a>
+            <a class="button button-quiet" href="#practice?case=mellow-cup-v1&amp;walkthrough=1" data-route-link data-i18n="landing.secondary"></a>
+          </div>
+          <p class="trust-line"><span aria-hidden="true">●</span><span data-i18n="landing.trust"></span></p>
+        </div>
+        <aside class="decision-loop" data-i18n-aria-label="landing.visual.label">
+          <p class="loop-kicker" data-i18n="landing.visual.label"></p>
+          <ol>
+            <li class="accent-coral"><span>01</span><strong data-i18n="landing.visual.pause"></strong></li>
+            <li class="accent-indigo"><span>02</span><strong data-i18n="landing.visual.ask"></strong></li>
+            <li class="accent-amber"><span>03</span><strong data-i18n="landing.visual.record"></strong></li>
+            <li class="accent-sage"><span>04</span><strong data-i18n="landing.visual.review"></strong></li>
+          </ol>
+        </aside>
+      </div>
+
+      <section class="feature-section" aria-labelledby="featureTitle">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="landing.features.eyebrow"></p>
+          <h2 id="featureTitle" data-i18n="landing.features.heading"></h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card accent-coral"><p class="feature-label" data-i18n="landing.feature.color.label"></p><h3 data-i18n="landing.feature.color.heading"></h3><p data-i18n="landing.feature.color.body"></p></article>
+          <article class="feature-card accent-indigo"><p class="feature-label" data-i18n="landing.feature.radar.label"></p><h3 data-i18n="landing.feature.radar.heading"></h3><p data-i18n="landing.feature.radar.body"></p></article>
+          <article class="feature-card accent-amber"><p class="feature-label" data-i18n="landing.feature.snapshot.label"></p><h3 data-i18n="landing.feature.snapshot.heading"></h3><p data-i18n="landing.feature.snapshot.body"></p></article>
+          <article class="feature-card accent-sage"><p class="feature-label" data-i18n="landing.feature.review.label"></p><h3 data-i18n="landing.feature.review.heading"></h3><p data-i18n="landing.feature.review.body"></p></article>
+        </div>
+      </section>
+
+      <section class="privacy-callout" aria-labelledby="landingPrivacyTitle">
+        <div><p class="eyebrow" data-i18n="nav.privacy"></p><h2 id="landingPrivacyTitle" data-i18n="landing.privacy.heading"></h2></div>
+        <div><p data-i18n="landing.privacy.body"></p><p class="supporting-copy" data-i18n="landing.privacy.note"></p><a class="text-link" href="#privacy" data-route-link data-i18n="nav.privacy"></a></div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="finalCtaTitle">
+        <p class="eyebrow" data-i18n="landing.final.eyebrow"></p>
+        <h2 id="finalCtaTitle" data-i18n="landing.final.heading"></h2>
+        <a class="button button-primary" href="#profile" data-route-link data-i18n="landing.final.cta"></a>
+      </section>
+      <p class="full-disclaimer" data-i18n="disclaimer.full"></p>
+    </section>
+
+    <section class="public-route reading-page" data-route="privacy" aria-labelledby="privacyTitle" hidden>
+      <p class="eyebrow" data-i18n="privacy.eyebrow"></p>
+      <h1 id="privacyTitle" tabindex="-1" data-i18n="privacy.heading"></h1>
+      <p class="page-intro" data-i18n="privacy.body"></p>
+      <div class="reading-grid">
+        <article><span class="status-dot accent-sage" aria-hidden="true"></span><h2 data-i18n="privacy.local.heading"></h2><p data-i18n="privacy.local.body"></p></article>
+        <article><span class="status-dot accent-indigo" aria-hidden="true"></span><h2 data-i18n="privacy.requests.heading"></h2><p data-i18n="privacy.requests.body"></p></article>
+        <article><span class="status-dot accent-amber" aria-hidden="true"></span><h2 data-i18n="privacy.export.heading"></h2><p data-i18n="privacy.export.body"></p></article>
+        <article><span class="status-dot accent-coral" aria-hidden="true"></span><h2 data-i18n="privacy.optional.heading"></h2><p data-i18n="privacy.optional.body"></p></article>
+      </div>
+      <p class="full-disclaimer" data-i18n="disclaimer.full"></p>
+      <a class="button button-secondary" href="#home" data-route-link data-i18n="privacy.back"></a>
+    </section>
+
+    <section class="public-route reading-page" data-route="how-it-works" aria-labelledby="howTitle" hidden>
+      <p class="eyebrow" data-i18n="how.eyebrow"></p>
+      <h1 id="howTitle" tabindex="-1" data-i18n="how.heading"></h1>
+      <p class="page-intro" data-i18n="how.body"></p>
+      <div class="steps-grid">
+        <article class="accent-coral"><p class="feature-label" data-i18n="how.step.reflect.label"></p><h2 data-i18n="how.step.reflect.heading"></h2><p data-i18n="how.step.reflect.body"></p></article>
+        <article class="accent-indigo"><p class="feature-label" data-i18n="how.step.check.label"></p><h2 data-i18n="how.step.check.heading"></h2><p data-i18n="how.step.check.body"></p></article>
+        <article class="accent-amber"><p class="feature-label" data-i18n="how.step.preserve.label"></p><h2 data-i18n="how.step.preserve.heading"></h2><p data-i18n="how.step.preserve.body"></p></article>
+        <article class="accent-sage"><p class="feature-label" data-i18n="how.step.review.label"></p><h2 data-i18n="how.step.review.heading"></h2><p data-i18n="how.step.review.body"></p></article>
+      </div>
+      <section class="mode-note" aria-labelledby="modeNoteTitle"><h2 id="modeNoteTitle" data-i18n="how.mode.heading"></h2><p data-i18n="how.mode.body"></p></section>
+      <p class="full-disclaimer" data-i18n="disclaimer.full"></p>
+      <a class="button button-primary" href="#today" data-route-link data-i18n="how.cta"></a>
+    </section>
+  </main>
+
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="app-sidebar">
+      <a class="brand" href="#today" data-route-link data-i18n-aria-label="brand.home"><span data-product-name></span><span class="brand-mark" aria-hidden="true">°</span></a>
+      <nav class="app-nav" id="desktopAppNav" data-i18n-aria-label="nav.app.label"></nav>
+      <p class="mode-indicator" data-mode-indicator></p>
+      <div class="sidebar-trust"><span aria-hidden="true">●</span><div><strong data-i18n="trust.short"></strong><small data-i18n="trust.detail"></small></div></div>
+      <a class="compact-disclaimer" href="#how-it-works" data-route-link data-i18n="disclaimer.compact"></a>
+    </aside>
+
+    <div class="app-column">
+      <header class="mobile-app-header">
+        <a class="brand" href="#today" data-route-link data-i18n-aria-label="brand.home"><span data-product-name></span><span class="brand-mark" aria-hidden="true">°</span></a>
+        <div class="mobile-header-actions"><span class="mode-indicator" data-mode-indicator></span><button class="button button-secondary mobile-menu-button" id="mobileNavOpen" type="button" data-i18n="nav.menu"></button></div>
+      </header>
+
+      <div class="status-message status-info" id="offlineStatus" role="status" hidden><span aria-hidden="true">i</span><p data-i18n="state.offline"></p></div>
+      <div class="status-message status-info app-loading" id="appLoading" role="status"><span class="loading-mark" aria-hidden="true"></span><p data-i18n="state.loading"></p></div>
+
+      <main class="app-main" id="appMain" tabindex="-1">
+        <section class="status-message status-error" id="storageRecovery" role="alert" aria-labelledby="storageRecoveryTitle" hidden>
+          <span aria-hidden="true">!</span>
+          <div><p class="eyebrow" data-i18n="state.storage.eyebrow"></p><h2 id="storageRecoveryTitle" data-i18n="state.storage.heading"></h2><p id="storageRecoveryMessage"></p></div>
+          <div class="status-actions"><button class="button button-secondary" id="downloadUnreadableData" type="button" data-i18n="state.storage.download"></button><button class="button button-danger-quiet" id="resetUnreadableData" type="button" data-i18n="state.storage.reset"></button></div>
+        </section>
+
+        <section class="app-route" data-route="today" aria-labelledby="todayTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" id="todayDate" data-i18n="today.eyebrow"></p><h1 id="todayTitle" tabindex="-1"></h1><p class="page-intro" data-i18n="today.body"></p></div><a class="button button-primary" href="#decisions" data-route-link data-i18n="today.action"></a></div>
+          <section class="activity-summary" aria-labelledby="activitySummaryTitle">
+            <h2 class="visually-hidden" id="activitySummaryTitle" data-i18n="today.summary.label"></h2>
+            <div><strong id="lessonStat">0</strong><span data-i18n="today.summary.practice"></span></div>
+            <div><strong id="passportStat">0</strong><span data-i18n="today.summary.companies"></span></div>
+            <div><strong id="receiptStat">0</strong><span data-i18n="today.summary.decisions"></span></div>
+          </section>
+          <section class="review-queue" aria-labelledby="reviewQueueTitle">
+            <div><p class="eyebrow" data-i18n="today.reviews.eyebrow"></p><h2 id="reviewQueueTitle"></h2><p id="reviewQueueBody"></p></div>
+            <a class="button button-secondary" id="reviewQueueAction" href="#practice" data-route-link></a>
+          </section>
+          <section class="next-step-card" aria-labelledby="nextStepTitle"><div><p class="eyebrow" data-i18n="today.next.eyebrow"></p><h2 id="nextStepTitle" data-i18n="today.next.heading"></h2><p data-i18n="today.next.body"></p></div><a class="circle-link" href="#companies" data-route-link data-i18n-aria-label="today.next.action"><span aria-hidden="true">→</span></a></section>
+        </section>
+
+        <section class="app-route" data-route="practice" aria-labelledby="practiceTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" data-i18n="practice.eyebrow"></p><h1 id="practiceTitle" tabindex="-1" data-i18n="practice.heading"></h1><p class="page-intro" data-i18n="practice.body"></p></div><span class="meta-pill" data-i18n="practice.caseCount"></span></div>
+
+          <div class="status-message status-info practice-route-status" id="practiceLoading" role="status" hidden><span class="loading-mark" aria-hidden="true"></span><p data-i18n="practice.loading"></p></div>
+          <section class="status-message status-error practice-route-status" id="practiceError" role="alert" aria-labelledby="practiceErrorTitle" hidden>
+            <span aria-hidden="true">!</span>
+            <div><h2 id="practiceErrorTitle" data-i18n="practice.error.heading"></h2><p id="practiceErrorBody" data-i18n="practice.error.body"></p></div>
+            <div class="status-actions"><button class="button button-secondary" id="practiceRetry" type="button" data-i18n="practice.error.retry"></button></div>
+          </section>
+
+          <section class="status-message status-error practice-recovery" id="practiceRecovery" role="region" aria-labelledby="practiceRecoveryTitle" hidden>
+            <span aria-hidden="true">!</span>
+            <div><h2 id="practiceRecoveryTitle" data-i18n="practice.recovery.heading"></h2><p id="practiceRecoveryMessage" role="status" aria-live="polite"></p><p data-i18n="practice.recovery.note"></p></div>
+            <button class="button button-secondary" id="downloadPracticeRecovery" type="button" data-i18n="practice.recovery.download"></button>
+          </section>
+
+          <section class="practice-case-chooser" id="practiceCaseChooser" aria-labelledby="practiceCaseChooserTitle" hidden>
+            <div class="section-heading compact-section-heading"><div><p class="eyebrow" data-i18n="practice.choose.eyebrow"></p><h2 id="practiceCaseChooserTitle" tabindex="-1" data-i18n="practice.choose.heading"></h2></div><p data-i18n="practice.choose.body"></p></div>
+            <div class="practice-case-grid" id="practiceCaseList"></div>
+            <p class="practice-local-note"><span aria-hidden="true">●</span><span data-i18n="practice.localNote"></span></p>
+          </section>
+
+          <section class="practice-workspace" id="practiceWorkspace" aria-labelledby="practiceCaseTitle" hidden>
+            <div class="practice-workspace-heading">
+              <button class="button button-quiet" id="practiceBackToCases" type="button" data-i18n="practice.backToCases"></button>
+              <div><p class="eyebrow" id="practiceCaseStatus"></p><h2 id="practiceCaseTitle" tabindex="-1"></h2><p class="supporting-copy" id="practiceCaseDescription"></p></div>
+              <button class="button button-danger-quiet" id="practiceReset" type="button" data-i18n="practice.reset"></button>
+            </div>
+
+            <p class="status-message status-info practice-walkthrough-note" id="practiceWalkthroughNote" data-i18n="practice.walkthrough.note" hidden></p>
+            <p class="practice-fiction-note" data-i18n="practice.fictionNote"></p>
+
+            <section class="practice-sources" aria-labelledby="practiceSourcesTitle">
+              <div class="practice-section-heading"><div><p class="feature-label" data-i18n="practice.sources.eyebrow"></p><h3 id="practiceSourcesTitle" data-i18n="practice.sources.heading"></h3></div><p data-i18n="practice.sources.body"></p></div>
+              <div class="practice-source-grid" id="practiceSourceList"></div>
+            </section>
+
+            <section class="practice-radar" aria-labelledby="practiceRadarTitle">
+              <div class="practice-section-heading"><div><p class="feature-label" data-i18n="practice.radar.eyebrow"></p><h3 id="practiceRadarTitle" data-i18n="practice.radar.heading"></h3></div><p data-i18n="practice.radar.body"></p></div>
+              <section class="risk-radar-priority" id="practiceRadarTopZone" aria-labelledby="practiceRadarTopZoneTitle" hidden>
+                <p class="feature-label" data-i18n="practice.radar.priority.eyebrow"></p>
+                <h4 id="practiceRadarTopZoneTitle"></h4>
+                <p id="practiceRadarTopZoneFrame"></p>
+                <p class="risk-radar-observed-label" data-i18n="practice.radar.observed"></p>
+                <ul class="risk-radar-reasons" id="practiceRadarTopZoneReasons"></ul>
+                <div class="risk-radar-question"><strong data-i18n="practice.radar.question"></strong><p id="practiceRadarQuestion"></p></div>
+              </section>
+              <p class="status-message status-info risk-radar-no-zone" id="practiceRadarNoZone" data-i18n="practice.radar.noZone" hidden></p>
+              <ul class="practice-radar-grid" id="practiceRadarList"></ul>
+              <details class="risk-radar-other" id="practiceRadarOtherZones" hidden>
+                <summary id="practiceRadarOtherZonesSummary"></summary>
+                <div id="practiceRadarOtherZonesList"></div>
+              </details>
+            </section>
+
+            <section class="practice-question-panel" aria-labelledby="practiceQuestionTitle">
+              <div class="practice-question-progress">
+                <p id="practiceStepProgress" role="status"></p>
+                <ol id="practiceStepNavigation" data-i18n-aria-label="practice.steps.label"></ol>
+              </div>
+              <form id="practiceQuestionForm" novalidate>
+                <p class="feature-label" id="practiceQuestionSection"></p>
+                <h3 id="practiceQuestionTitle" tabindex="-1"></h3>
+                <label class="practice-answer-label" for="practiceAnswer" data-i18n="practice.answer.label"></label>
+                <p class="practice-question-helper" id="practiceQuestionHelper"></p>
+                <textarea id="practiceAnswer" rows="7" aria-describedby="practiceQuestionHelper practiceSaveStatus" aria-errormessage="practiceAnswerError"></textarea>
+                <p class="field-error" id="practiceAnswerError" hidden data-i18n="practice.answer.error"></p>
+                <p class="practice-save-status" id="practiceSaveStatus" role="status" aria-live="polite"></p>
+
+                <section class="practice-interpretation" id="practiceInterpretation" aria-labelledby="practiceInterpretationTitle" hidden>
+                  <p class="feature-label" data-i18n="practice.interpretation.eyebrow"></p>
+                  <h4 id="practiceInterpretationTitle" tabindex="-1" data-i18n="practice.interpretation.heading"></h4>
+                  <p id="practiceInterpretationBody"></p>
+                  <p class="practice-interpretation-note" data-i18n="practice.interpretation.note"></p>
+                </section>
+
+                <div class="practice-question-actions">
+                  <button class="button button-primary" id="practiceSubmit" type="submit" data-i18n="practice.answer.submit"></button>
+                  <button class="button button-quiet" id="practicePrevious" type="button" data-i18n="practice.previous"></button>
+                  <button class="button button-secondary" id="practiceNext" type="button" data-i18n="practice.next"></button>
+                </div>
+              </form>
+            </section>
+
+            <section class="practice-complete" id="practiceComplete" aria-labelledby="practiceCompleteTitle" hidden>
+              <div><p class="eyebrow" data-i18n="practice.complete.eyebrow"></p><h3 id="practiceCompleteTitle" data-i18n="practice.complete.heading"></h3><p data-i18n="practice.complete.body"></p></div>
+              <div class="practice-complete-actions"><button class="button button-primary" id="practiceToCompanyMission" type="button" data-i18n="practice.complete.company"></button><button class="button button-secondary" id="practiceChooseAnother" type="button" data-i18n="practice.complete.action"></button></div>
+            </section>
+          </section>
+        </section>
+
+        <section class="app-route" data-route="companies" aria-labelledby="companiesTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" data-i18n="companies.eyebrow"></p><h1 id="companiesTitle" tabindex="-1" data-i18n="companies.heading"></h1><p class="page-intro" data-i18n="companies.body"></p></div><p class="meta-pill" data-i18n="companies.local"></p></div>
+
+          <section class="state-panel" id="companyMissionLoading" role="status" aria-live="polite"><h2 data-i18n="companies.loading.heading"></h2><p data-i18n="companies.loading.body"></p></section>
+          <section class="state-panel state-panel-error" id="companyMissionError" role="alert" hidden><h2 data-i18n="companies.error.heading"></h2><p id="companyMissionErrorBody" data-i18n="companies.error.body"></p><button class="button button-secondary" id="companyMissionRetry" type="button" data-i18n="state.retry"></button></section>
+          <section class="state-panel state-panel-warning" id="companyMissionRecovery" aria-labelledby="companyMissionRecoveryTitle" hidden><h2 id="companyMissionRecoveryTitle" data-i18n="companies.recovery.heading"></h2><p id="companyMissionRecoveryMessage"></p><button class="button button-secondary" id="downloadCompanyMissionRecovery" type="button" data-i18n="companies.recovery.download"></button></section>
+
+          <div id="companyMissionLanding" hidden>
+            <section class="legacy-company-import build-note" id="legacyCompanyImport" aria-labelledby="legacyCompanyImportTitle" hidden>
+              <div><h2 id="legacyCompanyImportTitle" data-i18n="companies.legacy.heading"></h2><p id="legacyCompanyImportSummary"></p><p data-i18n="companies.legacy.body"></p><p class="privacy-inline" data-i18n="companies.legacy.privacy"></p></div>
+              <div class="form-actions"><button class="button button-secondary" id="downloadLegacyCompanyBackup" type="button" data-i18n="companies.legacy.backup"></button><button class="button button-primary" id="migrateLegacyCompanies" type="button" data-i18n="companies.legacy.import" disabled></button></div>
+              <p class="practice-save-status" id="legacyCompanyMigrationStatus" role="status" aria-live="polite"></p>
+            </section>
+
+            <section aria-labelledby="savedCompaniesTitle">
+              <div class="section-heading-row"><div><h2 id="savedCompaniesTitle" tabindex="-1" data-i18n="companies.saved.heading"></h2><p data-i18n="companies.saved.body"></p></div><button class="button button-secondary" id="newCompanyMission" type="button" data-i18n="companies.new"></button></div>
+              <div class="company-card-list" id="companyMissionList"></div>
+              <p class="empty-copy" id="companyMissionEmpty" data-i18n="companies.empty"></p>
+            </section>
+
+            <form class="company-entry-card" id="companyEntryForm" novalidate aria-labelledby="companyEntryTitle">
+              <div><p class="feature-label" data-i18n="companies.entry.eyebrow"></p><h2 id="companyEntryTitle" tabindex="-1" data-i18n="companies.entry.heading"></h2><p data-i18n="companies.entry.body"></p></div>
+              <div class="form-error-summary" id="companyEntryErrorSummary" role="alert" tabindex="-1" hidden><h3 data-i18n="validation.heading"></h3><ul></ul></div>
+              <div class="company-entry-fields">
+                <label for="companyEntryName"><span data-i18n="companies.field.name"></span><input id="companyEntryName" required autocomplete="organization" aria-describedby="companyDuplicateWarning" aria-errormessage="companyEntryNameError" /><small class="field-error" id="companyEntryNameError" hidden></small></label>
+                <label for="companyEntryTicker"><span data-i18n="companies.field.ticker"></span><input id="companyEntryTicker" autocomplete="off" data-i18n-placeholder="companies.field.ticker.placeholder" /></label>
+                <label class="company-entry-note" for="companyEntryNote"><span data-i18n="companies.field.note"></span><textarea id="companyEntryNote" rows="3" data-i18n-placeholder="companies.field.note.placeholder"></textarea></label>
+              </div>
+              <p class="inline-warning" id="companyDuplicateWarning" role="status" hidden></p>
+              <div class="form-actions"><button class="button button-primary" type="submit" data-i18n="companies.entry.start"></button></div>
+            </form>
+
+            <details class="archived-companies" id="archivedCompaniesSection" hidden><summary data-i18n="companies.archived.heading"></summary><p data-i18n="companies.archived.body"></p><div class="company-card-list" id="archivedCompanyList"></div></details>
+          </div>
+
+          <section class="company-mission-workspace" id="companyMissionWorkspace" aria-labelledby="companyMissionTitle" hidden>
+            <div class="company-workspace-heading"><div><p class="feature-label" data-i18n="companies.workspace.eyebrow"></p><h2 id="companyMissionTitle" tabindex="-1"></h2><p id="companyMissionMeta"></p></div><button class="button button-quiet" id="companyMissionBack" type="button" data-i18n="companies.workspace.back"></button></div>
+            <p class="practice-save-status" id="companyMissionSaveStatus" role="status" aria-live="polite"></p>
+
+            <form id="companyMissionForm" novalidate>
+              <div class="form-error-summary" id="companyMissionErrorSummary" role="alert" tabindex="-1" hidden><h3 data-i18n="validation.heading"></h3><ul></ul></div>
+              <fieldset class="company-details-card"><legend data-i18n="companies.details.legend"></legend><div class="company-entry-fields"><label for="companyName"><span data-i18n="companies.field.name"></span><input id="companyName" required autocomplete="organization" aria-describedby="companyEditDuplicateWarning" aria-errormessage="companyNameError" /><small class="field-error" id="companyNameError" hidden></small></label><label for="companyTicker"><span data-i18n="companies.field.ticker"></span><input id="companyTicker" autocomplete="off" data-i18n-placeholder="companies.field.ticker.placeholder" /></label><label class="company-entry-note" for="companyNote"><span data-i18n="companies.field.note"></span><textarea id="companyNote" rows="3" data-i18n-placeholder="companies.field.note.placeholder"></textarea></label></div><p class="inline-warning" id="companyEditDuplicateWarning" role="status" hidden></p></fieldset>
+
+              <nav class="mission-step-nav" data-i18n-aria-label="companies.steps.label"><ol id="companyMissionStepNavigation"></ol></nav>
+              <div class="company-mission-layout">
+                <div class="company-mission-steps">
+                  <section class="mission-step" id="company-step-whatItSells" aria-labelledby="company-step-whatItSells-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="1"></p><h3 id="company-step-whatItSells-title" tabindex="-1" data-i18n="companies.step.whatItSells.heading"></h3><p id="whatItSellsHelp" data-i18n="companies.step.whatItSells.prompt"></p><label for="whatItSells" data-i18n="companies.answer.label"></label><textarea id="whatItSells" rows="5" aria-describedby="whatItSellsHelp whatItSellsState" data-company-field="whatItSells"></textarea><button class="unknown-toggle" type="button" aria-pressed="false" aria-controls="whatItSells" data-company-unknown="whatItSells"><span data-i18n="companies.unknown.action"></span><small id="whatItSellsState" data-company-unknown-state="whatItSells"></small></button></section>
+                  <section class="mission-step" id="company-step-whoPays" aria-labelledby="company-step-whoPays-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="2"></p><h3 id="company-step-whoPays-title" tabindex="-1" data-i18n="companies.step.whoPays.heading"></h3><p id="whoPaysHelp" data-i18n="companies.step.whoPays.prompt"></p><label for="whoPays" data-i18n="companies.answer.label"></label><textarea id="whoPays" rows="5" aria-describedby="whoPaysHelp whoPaysState" data-company-field="whoPays"></textarea><button class="unknown-toggle" type="button" aria-pressed="false" aria-controls="whoPays" data-company-unknown="whoPays"><span data-i18n="companies.unknown.action"></span><small id="whoPaysState" data-company-unknown-state="whoPays"></small></button></section>
+                  <section class="mission-step" id="company-step-howItMakesMoney" aria-labelledby="company-step-howItMakesMoney-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="3"></p><h3 id="company-step-howItMakesMoney-title" tabindex="-1" data-i18n="companies.step.howItMakesMoney.heading"></h3><p id="howItMakesMoneyHelp" data-i18n="companies.step.howItMakesMoney.prompt"></p><label for="howItMakesMoney" data-i18n="companies.answer.label"></label><textarea id="howItMakesMoney" rows="5" aria-describedby="howItMakesMoneyHelp howItMakesMoneyState" data-company-field="howItMakesMoney"></textarea><button class="unknown-toggle" type="button" aria-pressed="false" aria-controls="howItMakesMoney" data-company-unknown="howItMakesMoney"><span data-i18n="companies.unknown.action"></span><small id="howItMakesMoneyState" data-company-unknown-state="howItMakesMoney"></small></button></section>
+                  <section class="mission-step" id="company-step-whyCustomersStay" aria-labelledby="company-step-whyCustomersStay-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="4"></p><h3 id="company-step-whyCustomersStay-title" tabindex="-1" data-i18n="companies.step.whyCustomersStay.heading"></h3><p id="whyCustomersStayHelp" data-i18n="companies.step.whyCustomersStay.prompt"></p><label for="whyCustomersStay" data-i18n="companies.answer.label"></label><textarea id="whyCustomersStay" rows="5" aria-describedby="whyCustomersStayHelp whyCustomersStayState" data-company-field="whyCustomersStay"></textarea><button class="unknown-toggle" type="button" aria-pressed="false" aria-controls="whyCustomersStay" data-company-unknown="whyCustomersStay"><span data-i18n="companies.unknown.action"></span><small id="whyCustomersStayState" data-company-unknown-state="whyCustomersStay"></small></button></section>
+                  <section class="mission-step" id="company-step-structuralWeaknesses" aria-labelledby="company-step-structuralWeaknesses-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="5"></p><h3 id="company-step-structuralWeaknesses-title" tabindex="-1" data-i18n="companies.step.structuralWeaknesses.heading"></h3><p id="structuralWeaknessesHelp" data-i18n="companies.step.structuralWeaknesses.prompt"></p><label for="structuralWeaknesses" data-i18n="companies.answer.label"></label><textarea id="structuralWeaknesses" rows="5" aria-describedby="structuralWeaknessesHelp structuralWeaknessesState" data-company-field="structuralWeaknesses"></textarea><button class="unknown-toggle" type="button" aria-pressed="false" aria-controls="structuralWeaknesses" data-company-unknown="structuralWeaknesses"><span data-i18n="companies.unknown.action"></span><small id="structuralWeaknessesState" data-company-unknown-state="structuralWeaknesses"></small></button></section>
+                  <section class="mission-step" id="company-step-biggestUnknowns" aria-labelledby="company-step-biggestUnknowns-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="6"></p><h3 id="company-step-biggestUnknowns-title" tabindex="-1" data-i18n="companies.step.biggestUnknowns.heading"></h3><p id="biggestUnknownsHelp" data-i18n="companies.step.biggestUnknowns.prompt"></p><label for="biggestUnknowns" data-i18n="companies.answer.label"></label><textarea id="biggestUnknowns" rows="5" aria-describedby="biggestUnknownsHelp biggestUnknownsState" data-company-field="biggestUnknowns"></textarea><button class="unknown-toggle" type="button" aria-pressed="false" aria-controls="biggestUnknowns" data-company-unknown="biggestUnknowns"><span data-i18n="companies.unknown.action"></span><small id="biggestUnknownsState" data-company-unknown-state="biggestUnknowns"></small></button></section>
+
+                  <section class="mission-step source-step" id="company-step-source" aria-labelledby="company-step-source-title"><p class="feature-label" data-i18n="companies.step.label" data-step-number="7"></p><h3 id="company-step-source-title" tabindex="-1" data-i18n="companies.step.source.heading"></h3><p id="companySourceHelp" data-i18n="companies.step.source.prompt"></p><fieldset aria-describedby="companySourceHelp"><legend data-i18n="companies.source.legend"></legend><div class="source-form-grid"><label for="companySourceTitle"><span data-i18n="companies.source.title"></span><input id="companySourceTitle" required aria-errormessage="companySourceTitleError" /><small class="field-error" id="companySourceTitleError" hidden></small></label><label for="companySourceType"><span data-i18n="companies.source.type"></span><select id="companySourceType" required aria-describedby="companySourceTypeHelp"><option value="filing" data-i18n="companies.source.type.filing"></option><option value="earnings" data-i18n="companies.source.type.earnings"></option><option value="company_material" data-i18n="companies.source.type.company_material"></option><option value="industry_data" data-i18n="companies.source.type.industry_data"></option><option value="reputable_secondary" data-i18n="companies.source.type.reputable_secondary"></option><option value="social" data-i18n="companies.source.type.social"></option><option value="personal_note" data-i18n="companies.source.type.personal_note"></option></select><small id="companySourceTypeHelp"></small></label><label for="companySourceUrl"><span data-i18n="companies.source.url"></span><input id="companySourceUrl" type="url" inputmode="url" aria-errormessage="companySourceUrlError" /><small class="field-error" id="companySourceUrlError" hidden></small></label><label for="companySourceDate"><span data-i18n="companies.source.date"></span><input id="companySourceDate" type="date" aria-errormessage="companySourceDateError" /><small class="field-error" id="companySourceDateError" hidden></small></label><label for="companySourceLocation"><span data-i18n="companies.source.location"></span><input id="companySourceLocation" /></label><label class="source-note" for="companySourceNote"><span data-i18n="companies.source.note"></span><textarea id="companySourceNote" rows="4" required aria-errormessage="companySourceNoteError"></textarea><small class="field-error" id="companySourceNoteError" hidden></small></label></div><button class="button button-secondary" id="companyAddSource" type="button" data-i18n="companies.source.add"></button></fieldset><div class="company-source-list" id="companySourceList"></div></section>
+                </div>
+
+                <aside class="company-coverage-card" aria-labelledby="companyCoverageTitle"><p class="feature-label" data-i18n="companies.coverage.eyebrow"></p><h3 id="companyCoverageTitle" data-i18n="companies.coverage.heading"></h3><p data-i18n="companies.coverage.body"></p><ul id="companyCoverageList"></ul></aside>
+              </div>
+
+              <div class="company-mission-actions"><button class="button button-primary" id="companyRiskRadar" type="button" data-i18n="companies.action.radar"></button><button class="button button-secondary" id="companySaveLater" type="button" data-i18n="companies.action.later"></button><button class="button button-quiet" id="companyArchive" type="button" data-i18n="companies.action.archive"></button></div>
+            </form>
+
+            <section class="company-risk-radar" id="companyRiskRadarPanel" aria-labelledby="companyRiskRadarTitle" hidden>
+              <p class="eyebrow" data-i18n="companies.radar.eyebrow"></p>
+              <h2 id="companyRiskRadarTitle" tabindex="-1" data-i18n="companies.radar.heading"></h2>
+              <p class="company-risk-radar-intro" data-i18n="companies.radar.body"></p>
+              <section class="risk-radar-priority" id="companyRiskRadarTopZone" aria-labelledby="companyRiskRadarTopZoneTitle" hidden>
+                <p class="feature-label" data-i18n="companies.radar.priority.eyebrow"></p>
+                <h3 id="companyRiskRadarTopZoneTitle"></h3>
+                <p id="companyRiskRadarTopZoneFrame"></p>
+                <p class="risk-radar-observed-label" data-i18n="companies.radar.observed"></p>
+                <ul class="risk-radar-reasons" id="companyRiskRadarTopZoneReasons"></ul>
+                <div class="risk-radar-question"><strong data-i18n="companies.radar.question"></strong><p id="companyRiskRadarQuestion"></p></div>
+              </section>
+              <p class="status-message status-info risk-radar-no-zone" id="companyRiskRadarNoZone" data-i18n="companies.radar.noZone" hidden></p>
+              <section class="risk-radar-areas" aria-labelledby="companyRiskRadarAreasTitle">
+                <h3 id="companyRiskRadarAreasTitle" data-i18n="companies.radar.areas.heading"></h3>
+                <ul id="companyRiskRadarList"></ul>
+              </section>
+              <details class="risk-radar-other" id="companyRiskRadarOtherZones" hidden>
+                <summary id="companyRiskRadarOtherZonesSummary"></summary>
+                <div id="companyRiskRadarOtherZonesList"></div>
+              </details>
+              <div class="form-actions"><button class="button button-primary" id="companyToDecision" type="button" data-i18n="companies.radar.decision"></button><button class="button button-secondary" id="companyBackToMission" type="button" data-i18n="companies.radar.back"></button></div>
+            </section>
+          </section>
+        </section>
+
+        <section class="app-route" data-route="decisions" aria-labelledby="decisionsTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" data-i18n="decisions.eyebrow"></p><h1 id="decisionsTitle" tabindex="-1" data-i18n="decisions.heading"></h1><p class="page-intro" data-i18n="decisions.body"></p></div><span class="meta-pill" data-i18n="decisions.local"></span></div>
+          <div class="segmented-control" role="tablist" data-i18n-aria-label="nav.decisions"><button id="decisionNewTab" type="button" role="tab" aria-selected="true" aria-controls="decisionNewPanel" data-i18n="decisions.tab.new"></button><button id="decisionSavedTab" type="button" role="tab" aria-selected="false" aria-controls="decisionSavedPanel" tabindex="-1" data-i18n="decisions.tab.saved"></button></div>
+          <div id="decisionNewPanel" role="tabpanel" aria-labelledby="decisionNewTab">
+            <div class="status-message status-info" id="decisionLoading" role="status"><span aria-hidden="true">…</span><p data-i18n="decisions.loading"></p></div>
+            <div class="status-message status-error" id="decisionLoadError" role="alert" hidden><span aria-hidden="true">!</span><div><strong data-i18n="decisions.error.heading"></strong><p data-i18n="decisions.error.body"></p></div><button class="button button-secondary" id="decisionRetry" type="button" data-i18n="decisions.error.retry"></button></div>
+            <section class="decision-start-card" id="decisionStartPanel" aria-labelledby="decisionStartTitle" hidden>
+              <p class="eyebrow" data-i18n="decisions.start.eyebrow"></p><h2 id="decisionStartTitle" tabindex="-1" data-i18n="decisions.start.heading"></h2><p data-i18n="decisions.start.body"></p>
+              <label for="decisionSubject"><span data-i18n="decisions.subject.label"></span><select id="decisionSubject" aria-describedby="decisionSubjectHelp" aria-errormessage="decisionSubjectError"><option value="" data-i18n="decisions.subject.placeholder"></option></select><small id="decisionSubjectHelp" data-i18n="decisions.subject.help"></small></label>
+              <p class="field-error" id="decisionSubjectError" role="alert" data-i18n="decisions.subject.error" hidden></p>
+              <button class="button button-primary" id="decisionStart" type="button" data-i18n="decisions.start.action"></button>
+              <div class="decision-draft-list" id="decisionDraftList"></div>
+            </section>
+            <section id="decisionDraftPanel" hidden aria-labelledby="decisionDraftTitle">
+              <div class="section-heading-row"><div><p class="eyebrow" data-i18n="decisions.draft.eyebrow"></p><h2 id="decisionDraftTitle" tabindex="-1"></h2><p id="decisionDraftSubjectMeta"></p></div><button class="button button-secondary" id="decisionNewDraft" type="button" data-i18n="decisions.newDraft"></button></div>
+              <p class="practice-save-status" id="decisionSaveStatus" role="status" aria-live="polite"></p>
+              <form id="decisionForm" class="snapshot-form" novalidate>
+                <div class="form-error-summary" id="decisionErrorSummary" role="alert" tabindex="-1" hidden><h3 data-i18n="validation.heading"></h3><ul></ul></div>
+                <fieldset class="snapshot-choice" aria-errormessage="decisionErrorSummary"><legend data-i18n="decisions.intent.legend"></legend><div class="decision-intent-grid" id="decisionIntentOptions"></div></fieldset>
+                <label for="decisionWhyNowTrigger"><span data-i18n="decisions.whyNow.trigger"></span><select id="decisionWhyNowTrigger" aria-errormessage="decisionErrorSummary"><option value="" data-i18n="decisions.choose"></option></select></label>
+                <label for="decisionWhyNow"><span data-i18n="decisions.whyNow.prompt"></span><textarea id="decisionWhyNow" rows="3" aria-errormessage="decisionErrorSummary"></textarea></label>
+                <label for="decisionCoreBelief"><span data-i18n="decisions.core.prompt"></span><small id="decisionCoreHelp" data-i18n="decisions.core.help"></small><textarea id="decisionCoreBelief" rows="4" aria-describedby="decisionCoreHelp" aria-errormessage="decisionErrorSummary"></textarea></label>
+                <label for="decisionMustHappen"><span data-i18n="decisions.must.prompt"></span><textarea id="decisionMustHappen" rows="4" aria-errormessage="decisionErrorSummary"></textarea></label>
+                <label for="decisionBiggestConcern"><span data-i18n="decisions.concern.prompt"></span><textarea id="decisionBiggestConcern" rows="4" aria-errormessage="decisionErrorSummary"></textarea></label>
+                <label for="decisionChangeMind"><span data-i18n="decisions.change.prompt"></span><textarea id="decisionChangeMind" rows="4" aria-errormessage="decisionErrorSummary"></textarea></label>
+                <div class="snapshot-two-column"><label for="decisionReviewDate"><span data-i18n="decisions.reviewDate.prompt"></span><input id="decisionReviewDate" type="date" aria-errormessage="decisionErrorSummary" /><small data-i18n="decisions.reviewDate.help"></small></label><fieldset aria-errormessage="decisionErrorSummary"><legend data-i18n="decisions.confidence.legend"></legend><div class="compact-radio-list" id="decisionConfidenceOptions"></div></fieldset></div>
+                <section class="snapshot-section" aria-labelledby="decisionEvidenceTitle"><h3 id="decisionEvidenceTitle" data-i18n="decisions.evidence.heading"></h3><p data-i18n="decisions.evidence.body"></p><div id="decisionEvidenceList" class="check-list"></div><details id="decisionEvidenceCreator"><summary data-i18n="decisions.evidence.add"></summary><div class="snapshot-evidence-form"><label for="decisionEvidenceTitleInput"><span data-i18n="decisions.evidence.title"></span><input id="decisionEvidenceTitleInput" /></label><label for="decisionEvidenceType"><span data-i18n="decisions.evidence.type"></span><select id="decisionEvidenceType"></select></label><label for="decisionEvidenceUrl"><span data-i18n="decisions.evidence.url"></span><input id="decisionEvidenceUrl" type="url" /></label><label for="decisionEvidenceNote"><span data-i18n="decisions.evidence.note"></span><textarea id="decisionEvidenceNote" rows="3"></textarea></label><p class="field-error" id="decisionEvidenceError" role="alert" hidden></p><button class="button button-secondary" id="decisionAddEvidence" type="button" data-i18n="decisions.evidence.save"></button></div></details></section>
+                <fieldset class="snapshot-section" aria-errormessage="decisionErrorSummary"><legend data-i18n="decisions.personalFit.legend"></legend><fieldset><legend data-i18n="decisions.personalFit.money"></legend><div class="compact-radio-list" id="decisionMoneyFitOptions"></div></fieldset><fieldset><legend data-i18n="decisions.personalFit.essentials"></legend><div class="compact-radio-list" id="decisionEssentialsFitOptions"></div></fieldset></fieldset>
+                <fieldset class="snapshot-section" aria-errormessage="decisionErrorSummary"><legend data-i18n="decisions.urgency.prompt"></legend><div class="urgency-scale" id="decisionUrgencyOptions"></div><div class="scale-endpoints"><span data-i18n="decisions.urgency.low"></span><span data-i18n="decisions.urgency.high"></span></div></fieldset>
+                <aside class="snapshot-radar" aria-labelledby="decisionDraftRadarTitle"><p class="eyebrow" data-i18n="decisions.radar.eyebrow"></p><h3 id="decisionDraftRadarTitle" data-i18n="decisions.radar.heading"></h3><p data-i18n="decisions.radar.body"></p><div id="decisionDraftRadar"></div></aside>
+                <div class="form-actions"><button class="button button-primary" type="submit" data-i18n="decisions.reviewSnapshot"></button><button class="button button-quiet" id="decisionSaveLater" type="button" data-i18n="decisions.saveLater"></button></div>
+              </form>
+            </section>
+            <section class="snapshot-review" id="decisionPreLock" aria-labelledby="decisionPreLockTitle" hidden><p class="eyebrow" data-i18n="decisions.prelock.eyebrow"></p><h2 id="decisionPreLockTitle" tabindex="-1" data-i18n="decisions.prelock.heading"></h2><p data-i18n="decisions.prelock.body"></p><dl id="decisionPreLockSummary"></dl><section aria-labelledby="decisionPreLockRadarTitle"><h3 id="decisionPreLockRadarTitle" data-i18n="decisions.radar.heading"></h3><div id="decisionPreLockRadar"></div></section><div class="snapshot-review-actions"><button class="button button-secondary" id="decisionAnswerQuestion" type="button" data-i18n="decisions.prelock.answer"></button><button class="button button-secondary" id="decisionReviewAddEvidence" type="button" data-i18n="decisions.prelock.evidence"></button><button class="button button-secondary" id="decisionReviewConfidence" type="button" data-i18n="decisions.prelock.confidence"></button><button class="button button-secondary" id="decisionEditSnapshot" type="button" data-i18n="decisions.prelock.edit"></button></div><label class="acknowledgement"><input id="decisionAcknowledge" type="checkbox" /><span data-i18n="decisions.prelock.acknowledge"></span></label><p class="field-error" id="decisionAcknowledgeError" role="alert" data-i18n="decisions.prelock.acknowledgeError" hidden></p><button class="button button-primary" id="decisionOpenLock" type="button" data-i18n="decisions.prelock.lock"></button></section>
+          </div>
+          <div id="decisionSavedPanel" role="tabpanel" aria-labelledby="decisionSavedTab" hidden>
+            <div class="saved-heading"><div><h2 data-i18n="decisions.saved.heading"></h2><span id="receiptCount"></span></div><button class="button button-secondary" id="exportAll" type="button" data-i18n="decisions.saved.exportAll"></button></div>
+            <div class="review-layout"><section aria-labelledby="savedDecisionListTitle"><h2 class="visually-hidden" id="savedDecisionListTitle" data-i18n="decisions.saved.select"></h2><div id="receiptList" class="receipt-list"></div></section><article class="review-panel" id="reviewPanel" aria-live="off"></article></div>
+          </div>
+        </section>
+
+        <section class="app-route" data-route="learn" aria-labelledby="learnTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" data-i18n="learn.eyebrow"></p><h1 id="learnTitle" tabindex="-1" data-i18n="learn.heading"></h1><p class="page-intro" data-i18n="learn.body"></p></div></div>
+          <article class="learning-card"><p class="feature-label" data-i18n="learn.card.label"></p><h2 data-i18n="learn.card.heading"></h2><p data-i18n="learn.card.body"></p><ul><li data-i18n="learn.card.q1"></li><li data-i18n="learn.card.q2"></li><li data-i18n="learn.card.q3"></li></ul><a class="button button-secondary" href="#practice" data-route-link data-i18n="learn.action"></a></article>
+          <p class="build-note" data-i18n="learn.note"></p>
+        </section>
+
+        <section class="app-route" data-route="profile" aria-labelledby="profileTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" data-i18n="profile.eyebrow"></p><h1 id="profileTitle" tabindex="-1" data-i18n="profile.heading"></h1><p class="page-intro" data-i18n="profile.body"></p></div></div>
+          <div class="decision-color-loading status-message status-info" id="decisionColorLoading" role="status"><span aria-hidden="true">…</span><p id="decisionColorLoadingMessage" data-i18n="profile.loading"></p></div>
+          <div class="decision-color-recovery status-message status-error" id="decisionColorRecovery" role="region" aria-labelledby="decisionColorRecoveryTitle" hidden><span aria-hidden="true">!</span><div><h2 id="decisionColorRecoveryTitle" data-i18n="profile.recovery.heading"></h2><p id="decisionColorRecoveryMessage" role="status" aria-live="polite"></p><p data-i18n="profile.recovery.note"></p></div><button class="button button-secondary" id="downloadDecisionColorRecovery" type="button" data-i18n="profile.recovery.download"></button></div>
+          <form class="decision-color-assessment" id="decisionColorForm" hidden>
+            <div class="decision-color-progress-heading"><p id="decisionColorProgressText"></p><p data-i18n="profile.progress.note"></p></div>
+            <div class="decision-color-progress" id="decisionColorProgress" role="progressbar" aria-labelledby="decisionColorProgressText" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><span id="decisionColorProgressFill"></span></div>
+            <fieldset class="choice-group" id="decisionColorQuestionGroup" aria-describedby="decisionColorInstruction" aria-errormessage="decisionColorError">
+              <legend><span id="decisionColorQuestionTitle" role="heading" aria-level="2" tabindex="-1"></span></legend>
+              <p class="decision-color-instruction" id="decisionColorInstruction" data-i18n="profile.instruction"></p>
+              <div class="card-choice-grid decision-color-options" id="decisionColorOptions"></div>
+              <p class="onboarding-error" id="decisionColorError" role="alert" data-i18n="profile.error" hidden></p>
+            </fieldset>
+            <div class="decision-color-actions">
+              <button class="button button-secondary" id="decisionColorPrevious" type="button" data-i18n="profile.previous"></button>
+              <button class="button button-primary" id="decisionColorNext" type="submit" data-i18n="profile.next"></button>
+            </div>
+            <div class="decision-color-secondary-actions"><button class="text-button" id="decisionColorRestart" type="button" data-i18n="profile.restart" hidden></button></div>
+            <p class="decision-color-save-status" id="decisionColorSaveStatus" role="status" aria-live="polite"></p>
+          </form>
+          <section class="color-result" id="decisionColorResult" aria-labelledby="colorResultTitle" hidden>
+            <div class="color-result-error status-message status-error" id="decisionColorResultError" role="alert" hidden><span aria-hidden="true">!</span><div><h2 id="decisionColorResultErrorTitle" tabindex="-1" data-i18n="profile.result.error.heading"></h2><p data-i18n="profile.result.error.body"></p></div><button class="button button-secondary" id="decisionColorResultErrorAction" type="button" data-i18n="profile.result.error.action"></button></div>
+            <div id="decisionColorResultContent">
+              <p class="eyebrow" data-i18n="profile.result.eyebrow"></p>
+              <h2 id="colorResultTitle" tabindex="-1"></h2>
+              <p class="color-result-blend-note" id="colorResultBlendNote" hidden></p>
+              <div class="color-profile-grid" id="colorResultProfiles"></div>
+              <section class="color-distribution-section" aria-labelledby="colorDistributionTitle">
+                <h3 id="colorDistributionTitle" data-i18n="profile.result.distribution"></h3>
+                <p class="color-result-summary" id="colorResultSummary"></p>
+                <ul class="palette-distribution" id="colorResultDistribution"></ul>
+              </section>
+              <section class="color-result-context" aria-labelledby="colorResultMetadataTitle">
+                <h3 id="colorResultMetadataTitle" data-i18n="profile.result.metadata"></h3>
+                <dl><div><dt data-i18n="profile.result.date.label"></dt><dd id="colorResultDate"></dd></div><div><dt data-i18n="profile.result.version.label"></dt><dd id="colorResultVersion"></dd></div></dl>
+                <p class="mandatory-qualifier" data-i18n="profile.result.qualifier"></p>
+                <p data-i18n="profile.result.scenarioQualifier"></p>
+                <p data-i18n="profile.result.note"></p>
+              </section>
+              <div class="color-result-actions">
+                <a class="button button-primary" href="#practice" data-route-link data-i18n="profile.result.next.practice"></a>
+                <a class="button button-secondary" href="#companies" data-route-link data-i18n="profile.result.next.company"></a>
+                <button class="button button-quiet" id="decisionColorSharePreview" type="button" data-i18n="profile.result.share"></button>
+                <button class="text-button" id="decisionColorRetake" type="button" data-i18n="profile.retake"></button>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="app-route" data-route="settings" aria-labelledby="settingsTitle" hidden>
+          <div class="app-page-heading"><div><p class="eyebrow" data-i18n="settings.eyebrow"></p><h1 id="settingsTitle" tabindex="-1" data-i18n="settings.heading"></h1><p class="page-intro" data-i18n="settings.body"></p></div></div>
+          <div class="settings-grid">
+            <section class="settings-card accent-coral"><p class="feature-label" data-i18n="settings.onboarding.label"></p><h2 data-i18n="settings.onboarding.heading"></h2><p data-i18n="settings.onboarding.body"></p><p class="settings-status" id="onboardingSettingsStatus"></p><div class="status-message status-error" id="onboardingUnavailableState" role="status" hidden><p data-i18n="onboarding.unavailable.persistent"></p><button class="button button-secondary" id="retryOnboarding" type="button" data-i18n="onboarding.retry"></button></div><button class="button button-secondary" id="restartOnboarding" type="button" data-i18n="settings.onboarding.restart"></button></section>
+            <section class="settings-card accent-sage"><p class="feature-label" data-i18n="settings.privacy.label"></p><h2 data-i18n="settings.privacy.heading"></h2><p data-i18n="settings.privacy.body"></p><button class="button button-secondary" id="settingsExport" type="button" data-i18n="settings.export"></button></section>
+            <section class="settings-card settings-card-wide accent-amber" aria-labelledby="settingsImportTitle">
+              <p class="feature-label" data-i18n="settings.import.label"></p><h2 id="settingsImportTitle" data-i18n="settings.import.heading"></h2><p data-i18n="settings.import.body"></p>
+              <label for="settingsImportFile"><span data-i18n="settings.import.file"></span><input id="settingsImportFile" type="file" accept="application/json,.json" /></label>
+              <fieldset class="import-mode-options"><legend data-i18n="settings.import.mode.legend"></legend><label><input type="radio" name="settingsImportMode" value="replace" checked /><span data-i18n="settings.import.mode.replace"></span></label><label><input type="radio" name="settingsImportMode" value="merge" /><span data-i18n="settings.import.mode.merge"></span></label></fieldset>
+              <button class="button button-secondary" id="settingsImportPreview" type="button" data-i18n="settings.import.preview"></button>
+              <section class="import-preview" id="settingsImportPreviewPanel" aria-labelledby="settingsImportPreviewTitle" hidden><h3 id="settingsImportPreviewTitle" tabindex="-1" data-i18n="settings.import.preview.heading"></h3><p id="settingsImportPreviewSummary"></p><p class="inline-warning" id="settingsImportConflicts" role="alert" hidden></p><div id="settingsImportReplaceSafety" hidden><p data-i18n="settings.import.replace.warning"></p><button class="button button-secondary" id="settingsImportBackup" type="button" data-i18n="settings.import.replace.backup"></button><label class="acknowledgement"><input id="settingsImportReplaceAgreement" type="checkbox" disabled /><span data-i18n="settings.import.replace.confirm"></span></label></div><button class="button button-primary" id="settingsImportCommit" type="button" disabled data-i18n="settings.import.commit"></button></section>
+              <p class="settings-status" id="settingsImportStatus" role="status" aria-live="polite"></p>
+            </section>
+            <section class="settings-card accent-indigo"><p class="feature-label" data-i18n="settings.motion.label"></p><h2 data-i18n="settings.motion.heading"></h2><p data-i18n="settings.motion.body"></p></section>
+            <section class="settings-card accent-sage"><p class="feature-label" data-i18n="settings.offline.label"></p><h2 data-i18n="settings.offline.heading"></h2><p data-i18n="settings.offline.body"></p><p class="settings-status" id="offlineReadinessStatus" role="status" aria-live="polite" data-i18n="settings.offline.preparing"></p></section>
+            <section class="settings-card accent-amber"><p class="feature-label" data-i18n="settings.network.label"></p><h2 data-i18n="settings.network.heading"></h2><p data-i18n="settings.network.body"></p></section>
+            <section class="settings-card destructive-card"><p class="feature-label" data-i18n="settings.delete.label"></p><h2 data-i18n="settings.delete.heading"></h2><p data-i18n="settings.delete.body"></p><button class="button button-danger" id="clearData" type="button" data-i18n="settings.delete.action"></button></section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog class="dialog onboarding-dialog" id="onboardingDialog" aria-labelledby="onboardingWelcomeTitle" aria-describedby="onboardingWelcomeDescription">
+    <p class="visually-hidden" id="onboardingStepAnnouncement" role="status" aria-live="polite"></p>
+
+    <section class="onboarding-step" data-onboarding-step="welcome">
+      <p class="onboarding-progress" data-i18n="onboarding.progress" data-onboarding-progress="1"></p>
+      <h2 id="onboardingWelcomeTitle" tabindex="-1" data-i18n="onboarding.welcome.heading"></h2>
+      <p class="onboarding-intro" id="onboardingWelcomeDescription" data-i18n="onboarding.welcome.body"></p>
+      <p class="onboarding-trust"><span aria-hidden="true">●</span><span data-i18n="onboarding.welcome.trust"></span></p>
+      <div class="onboarding-actions"><button class="button button-quiet" type="button" data-onboarding-skip data-i18n="onboarding.skip"></button><button class="button button-primary" id="onboardingWelcomeContinue" type="button" data-i18n="onboarding.continue"></button></div>
+    </section>
+
+    <section class="onboarding-step" data-onboarding-step="experience" hidden>
+      <p class="onboarding-progress" data-i18n="onboarding.progress" data-onboarding-progress="2"></p>
+      <h2 id="onboardingExperienceTitle" tabindex="-1" data-i18n="onboarding.experience.heading"></h2>
+      <p class="onboarding-intro" id="onboardingExperienceInstruction" data-i18n="onboarding.experience.instruction"></p>
+      <p class="onboarding-error" id="onboardingExperienceError" role="alert" hidden data-i18n="onboarding.experience.error"></p>
+      <fieldset class="onboarding-choice-group" aria-describedby="onboardingExperienceInstruction" aria-errormessage="onboardingExperienceError">
+        <legend class="visually-hidden" data-i18n="onboarding.experience.legend"></legend>
+        <label class="onboarding-choice"><input type="radio" name="onboardingExperience" value="new" /><span><strong data-i18n="onboarding.experience.new.title"></strong><span data-i18n="onboarding.experience.new.description"></span><small data-onboarding-selection-state="new"></small></span></label>
+        <label class="onboarding-choice"><input type="radio" name="onboardingExperience" value="exploring" /><span><strong data-i18n="onboarding.experience.exploring.title"></strong><span data-i18n="onboarding.experience.exploring.description"></span><small data-onboarding-selection-state="exploring"></small></span></label>
+        <label class="onboarding-choice"><input type="radio" name="onboardingExperience" value="active_unstructured" /><span><strong data-i18n="onboarding.experience.active_unstructured.title"></strong><span data-i18n="onboarding.experience.active_unstructured.description"></span><small data-onboarding-selection-state="active_unstructured"></small></span></label>
+        <label class="onboarding-choice"><input type="radio" name="onboardingExperience" value="advanced" /><span><strong data-i18n="onboarding.experience.advanced.title"></strong><span data-i18n="onboarding.experience.advanced.description"></span><small data-onboarding-selection-state="advanced"></small></span></label>
+      </fieldset>
+      <div class="onboarding-actions"><button class="button button-quiet" id="onboardingExperienceBack" type="button" data-i18n="onboarding.back"></button><button class="button button-quiet" type="button" data-onboarding-skip data-i18n="onboarding.skip"></button><button class="button button-primary" id="onboardingExperienceContinue" type="button" data-i18n="onboarding.continue"></button></div>
+    </section>
+
+    <section class="onboarding-step" data-onboarding-step="activity" hidden>
+      <p class="onboarding-progress" data-i18n="onboarding.progress" data-onboarding-progress="3"></p>
+      <h2 id="onboardingActivityTitle" tabindex="-1" data-i18n="onboarding.activity.heading"></h2>
+      <p class="onboarding-intro" id="onboardingActivityInstruction" data-i18n="onboarding.activity.instruction"></p>
+      <p class="onboarding-activity-summary" id="onboardingActivitySummary"></p>
+      <div class="onboarding-activity-actions"><button class="button button-primary" id="onboardingPrimaryActivity" type="button" data-i18n="onboarding.activity.decision_color"></button><button class="button button-secondary" id="onboardingSecondaryActivity" type="button" data-i18n="onboarding.activity.practice"></button></div>
+      <p class="onboarding-unavailable-activity" id="onboardingUnavailableActivity" hidden data-i18n="onboarding.activity.deep_mode.unavailable"></p>
+      <div class="onboarding-actions"><button class="button button-quiet" id="onboardingActivityBack" type="button" data-i18n="onboarding.back"></button><button class="button button-quiet" type="button" data-onboarding-skip data-i18n="onboarding.skip"></button></div>
+    </section>
+
+    <p class="onboarding-save-status" id="onboardingSaveStatus" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <dialog class="dialog mobile-nav-dialog" id="mobileNavDialog" aria-labelledby="mobileNavTitle"><div class="dialog-heading"><h2 id="mobileNavTitle" data-i18n="dialog.mobile.title"></h2><button class="icon-button" id="mobileNavClose" type="button" data-i18n-aria-label="nav.close"><span aria-hidden="true">×</span></button></div><nav class="dialog-nav" id="mobileAppNav" data-i18n-aria-label="nav.app.label"></nav></dialog>
+
+  <dialog class="dialog confirm-dialog" id="confirmDialog" aria-labelledby="confirmDialogTitle" aria-describedby="confirmDialogBody"><h2 id="confirmDialogTitle"></h2><p id="confirmDialogBody"></p><div class="dialog-actions"><button class="button button-secondary" id="confirmDialogDownload" type="button" data-i18n="dialog.confirm.download" hidden></button><button class="button button-quiet" id="confirmDialogCancel" type="button" autofocus data-i18n="dialog.confirm.cancel"></button><button class="button button-danger" id="confirmDialogAccept" type="button" data-i18n="dialog.confirm.delete"></button></div></dialog>
+
+  <dialog class="dialog share-card-dialog" id="decisionColorShareDialog" aria-labelledby="decisionColorShareTitle" aria-describedby="decisionColorShareDescription decisionColorSharePrivacy decisionColorShareAvailability">
+    <div class="dialog-heading"><h2 id="decisionColorShareTitle" data-i18n="profile.share.dialog.heading"></h2><button class="button button-quiet" id="decisionColorShareCancel" type="button" autofocus data-i18n="profile.share.cancel"></button></div>
+    <p id="decisionColorShareDescription" data-i18n="profile.share.dialog.body"></p>
+    <div class="share-card-preview"><img id="decisionColorShareImage" alt="" aria-hidden="true" /><p id="decisionColorShareAlt"></p></div>
+    <p class="share-card-privacy" id="decisionColorSharePrivacy" data-i18n="profile.share.dialog.privacy"></p>
+    <p id="decisionColorShareAvailability"></p>
+    <p class="decision-color-share-status" id="decisionColorShareStatus" role="status" aria-live="polite"></p>
+    <div class="dialog-actions"><button class="button button-secondary" id="decisionColorShareDownload" type="button" data-i18n="profile.share.download"></button><button class="button button-primary" id="decisionColorShareNative" type="button" data-i18n="profile.share.native"></button></div>
+  </dialog>
+
+  <dialog class="dialog" id="decisionLockDialog" aria-labelledby="decisionLockTitle" aria-describedby="decisionLockBody">
+    <h2 id="decisionLockTitle" data-i18n="decisions.lock.heading"></h2><p id="decisionLockBody" data-i18n="decisions.lock.body"></p>
+    <label class="acknowledgement"><input id="decisionLockAgreement" type="checkbox" /><span data-i18n="decisions.lock.checkbox"></span></label>
+    <p class="field-error" id="decisionLockError" role="alert" hidden></p><p id="decisionLockStatus" role="status" aria-live="polite"></p>
+    <div class="dialog-actions"><button class="button button-quiet" id="decisionLockCancel" type="button" autofocus data-i18n="decisions.lock.cancel"></button><button class="button button-primary" id="decisionLockConfirm" type="button" disabled data-i18n="decisions.lock.confirm"></button></div>
+  </dialog>
+
+  <dialog class="dialog amendment-dialog" id="decisionAmendmentDialog" aria-labelledby="decisionAmendmentTitle" aria-describedby="decisionAmendmentBody">
+    <h2 id="decisionAmendmentTitle" data-i18n="decisions.amendment.heading"></h2><p id="decisionAmendmentBody" data-i18n="decisions.amendment.body"></p>
+    <label for="decisionAmendmentReason"><span data-i18n="decisions.amendment.reason"></span><textarea id="decisionAmendmentReason" rows="3"></textarea></label>
+    <fieldset><legend data-i18n="decisions.amendment.fields"></legend><div id="decisionAmendmentFields" class="check-list"></div></fieldset>
+    <div id="decisionAmendmentInputs"></div><p class="field-error" id="decisionAmendmentError" role="alert" hidden></p>
+    <div class="dialog-actions"><button class="button button-quiet" id="decisionAmendmentCancel" type="button" autofocus data-i18n="decisions.amendment.cancel"></button><button class="button button-primary" id="decisionAmendmentSave" type="button" data-i18n="decisions.amendment.save"></button></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
