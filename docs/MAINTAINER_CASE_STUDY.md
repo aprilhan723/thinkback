@@ -71,4 +71,4 @@ Private decision records, ThinkBack exports, analytics, hidden telemetry, creden
 
 ## Current limits and next evidence
 
-The project is early. There are no claimed users, completed beta participants, testimonials, downloads, or maintenance fixes from external reports yet. The first beta round follows the [public testing guide](BETA_TESTING.md). A maintenance release will be created only after a real, verified change warrants a semantically correct version.
+The project is early and makes no adoption, retention, download, or testimonial claim. In the first beta round, five real testers voluntarily reported to the maintainer that they completed the fictional walkthrough across three mobile and two desktop setups. These maintainer-relayed reports were not independently observed and were not inferred from analytics. They produced a scoped [maintenance issue](https://github.com/aprilhan723/thinkback/issues/6), regression tests, and the 0.2.1 Practice-flow maintenance work described in the [public testing guide](BETA_TESTING.md).

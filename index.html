@@ -183,27 +183,11 @@
               <div class="practice-source-grid" id="practiceSourceList"></div>
             </section>
 
-            <section class="practice-radar" aria-labelledby="practiceRadarTitle">
-              <div class="practice-section-heading"><div><p class="feature-label" data-i18n="practice.radar.eyebrow"></p><h3 id="practiceRadarTitle" data-i18n="practice.radar.heading"></h3></div><p data-i18n="practice.radar.body"></p></div>
-              <section class="risk-radar-priority" id="practiceRadarTopZone" aria-labelledby="practiceRadarTopZoneTitle" hidden>
-                <p class="feature-label" data-i18n="practice.radar.priority.eyebrow"></p>
-                <h4 id="practiceRadarTopZoneTitle"></h4>
-                <p id="practiceRadarTopZoneFrame"></p>
-                <p class="risk-radar-observed-label" data-i18n="practice.radar.observed"></p>
-                <ul class="risk-radar-reasons" id="practiceRadarTopZoneReasons"></ul>
-                <div class="risk-radar-question"><strong data-i18n="practice.radar.question"></strong><p id="practiceRadarQuestion"></p></div>
-              </section>
-              <p class="status-message status-info risk-radar-no-zone" id="practiceRadarNoZone" data-i18n="practice.radar.noZone" hidden></p>
-              <ul class="practice-radar-grid" id="practiceRadarList"></ul>
-              <details class="risk-radar-other" id="practiceRadarOtherZones" hidden>
-                <summary id="practiceRadarOtherZonesSummary"></summary>
-                <div id="practiceRadarOtherZonesList"></div>
-              </details>
-            </section>
-
             <section class="practice-question-panel" aria-labelledby="practiceQuestionTitle">
               <div class="practice-question-progress">
                 <p id="practiceStepProgress" role="status"></p>
+                <progress class="practice-progress-bar" id="practiceProgressBar" max="6" value="1" aria-labelledby="practiceStepProgress"></progress>
+                <p class="practice-navigation-hint" data-i18n="practice.step.navigationHint"></p>
                 <ol id="practiceStepNavigation" data-i18n-aria-label="practice.steps.label"></ol>
               </div>
               <form id="practiceQuestionForm" novalidate>
@@ -211,7 +195,8 @@
                 <h3 id="practiceQuestionTitle" tabindex="-1"></h3>
                 <label class="practice-answer-label" for="practiceAnswer" data-i18n="practice.answer.label"></label>
                 <p class="practice-question-helper" id="practiceQuestionHelper"></p>
-                <textarea id="practiceAnswer" rows="7" aria-describedby="practiceQuestionHelper practiceSaveStatus" aria-errormessage="practiceAnswerError"></textarea>
+                <p class="practice-keyboard-hint" id="practiceKeyboardHint" data-i18n="practice.answer.keyboardHint"></p>
+                <textarea id="practiceAnswer" rows="7" aria-describedby="practiceQuestionHelper practiceKeyboardHint practiceSaveStatus" aria-errormessage="practiceAnswerError"></textarea>
                 <p class="field-error" id="practiceAnswerError" hidden data-i18n="practice.answer.error"></p>
                 <p class="practice-save-status" id="practiceSaveStatus" role="status" aria-live="polite"></p>
 
@@ -228,6 +213,24 @@
                   <button class="button button-secondary" id="practiceNext" type="button" data-i18n="practice.next"></button>
                 </div>
               </form>
+            </section>
+
+            <section class="practice-radar" aria-labelledby="practiceRadarTitle">
+              <div class="practice-section-heading"><div><p class="feature-label" data-i18n="practice.radar.eyebrow"></p><h3 id="practiceRadarTitle" data-i18n="practice.radar.heading"></h3></div><p data-i18n="practice.radar.body"></p></div>
+              <section class="risk-radar-priority" id="practiceRadarTopZone" aria-labelledby="practiceRadarTopZoneTitle" hidden>
+                <p class="feature-label" data-i18n="practice.radar.priority.eyebrow"></p>
+                <h4 id="practiceRadarTopZoneTitle"></h4>
+                <p id="practiceRadarTopZoneFrame"></p>
+                <p class="risk-radar-observed-label" data-i18n="practice.radar.observed"></p>
+                <ul class="risk-radar-reasons" id="practiceRadarTopZoneReasons"></ul>
+                <div class="risk-radar-question"><strong data-i18n="practice.radar.question"></strong><p id="practiceRadarQuestion"></p></div>
+              </section>
+              <p class="status-message status-info risk-radar-no-zone" id="practiceRadarNoZone" data-i18n="practice.radar.noZone" hidden></p>
+              <ul class="practice-radar-grid" id="practiceRadarList"></ul>
+              <details class="risk-radar-other" id="practiceRadarOtherZones" hidden>
+                <summary id="practiceRadarOtherZonesSummary"></summary>
+                <div id="practiceRadarOtherZonesList"></div>
+              </details>
             </section>
 
             <section class="practice-complete" id="practiceComplete" aria-labelledby="practiceCompleteTitle" hidden>

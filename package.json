@@ -1,6 +1,6 @@
 {
   "name": "thinkback-decision-journal",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A private, local-first decision-learning journal for preserving and reviewing investment reasoning without stock picks.",
   "license": "MIT",
   "repository": "github:aprilhan723/thinkback",

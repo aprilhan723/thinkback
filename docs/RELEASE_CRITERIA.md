@@ -118,6 +118,8 @@ Evidence: security test results, dependency inventory, threat-model approval, he
 
 Current source-release status (0.2.0): **automated gate met**. On 2026-08-14, `pnpm run check` passed TypeScript checking, 132 unit/integration tests, 2 PWA contract tests, and 14 Chromium end-to-end tests with zero failures or skips. The checked-in GitHub Actions workflow runs the same gate on Node.js 22. `node --check script.js` is the current JavaScript syntax check; the project has no separate formatter or linter. Dedicated automated WCAG tooling, the manual screen-reader matrix, production deployment/header validation, and rollback rehearsal remain required before a hosted production release. `docs/REPO_AUDIT.md`, sections 9 and 19, is historical evidence of the pre-data-layer repository.
 
+Current maintenance-release status (0.2.1): **local automated gate met**. On 2026-08-15, `pnpm run check` passed TypeScript checking and build, 136 Node tests, 3 focused PWA/hosted-header tests, and 14 Chromium E2E tests with zero failures or skips. The release commit, CI, deployment, and remaining manual-device limit are recorded in [the 0.2.1 release notes](RELEASE_NOTES_0.2.1.md); publication remains contingent on hosted verification.
+
 ## 10. Deployment and operations gate
 
 - Production/staging deployment configuration is version-controlled and reproducible.

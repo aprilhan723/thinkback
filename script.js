@@ -475,7 +475,7 @@ function updateRoute(focusHeading = true) {
     const requestedCaseId = routeQueryParam(location.hash, "case");
     if (requestedCaseId) pendingPracticeCaseId = requestedCaseId;
     void preparePracticeMode();
-  }
+  } else if (activePracticeCaseId) void flushPracticeAutosave();
   if (route === "companies") void prepareCompanyMission();
   else if (activeCompanyId) void flushCompanyAutosave();
 
@@ -833,9 +833,10 @@ function renderPracticeProgressState() {
   const question = practiceCase.questions[activePracticeStepIndex];
   if (!question) return;
   const completed = progress.completedSteps.includes(question.id);
+  const submitting = $('#practiceQuestionForm').getAttribute("aria-busy") === "true";
   $('#practiceCaseStatus').textContent = practiceProgressStatus(progress);
   $('#practiceInterpretation').hidden = !completed;
-  $('#practiceSubmit').textContent = message(completed ? "practice.answer.update" : "practice.answer.submit");
+  $('#practiceSubmit').textContent = message(submitting ? "practice.answer.submitting" : completed ? "practice.answer.update" : "practice.answer.submit");
   $('#practiceComplete').hidden = !onboardingApi.isPracticeCaseComplete(progress);
   renderPracticeStepNavigation(practiceCase, progress);
   renderPracticeRadar(progress);
@@ -850,6 +851,8 @@ function renderPracticeQuestion(focusQuestion = false) {
   activePracticeStepIndex = Math.max(0, Math.min(activePracticeStepIndex, practiceCase.questions.length - 1));
   const question = practiceCase.questions[activePracticeStepIndex];
   $('#practiceStepProgress').textContent = message("practice.step.progress", { current: activePracticeStepIndex + 1 });
+  $('#practiceProgressBar').max = practiceCase.questions.length;
+  $('#practiceProgressBar').value = activePracticeStepIndex + 1;
   $('#practiceQuestionSection').textContent = question.sectionLabel;
   $('#practiceQuestionTitle').textContent = question.prompt;
   $('#practiceQuestionHelper').textContent = question.helper;
@@ -889,6 +892,7 @@ async function preparePracticeMode() {
     return;
   }
   try {
+    await flushPracticeAutosave();
     const result = await onboardingLayer.repositories.practiceProgress.listRecoverably();
     if (sequence !== practiceLoadSequence) return;
     invalidPracticeRecords = result.invalidRecords;
@@ -1021,6 +1025,16 @@ async function flushPracticeAutosave() {
   if (practiceAutosaveTimer !== null) clearTimeout(practiceAutosaveTimer);
   if (practiceAutosavePending) await persistPendingPracticeAutosave();
   await practiceSaveQueue;
+}
+
+function setPracticeSubmitting(submitting) {
+  const form = $('#practiceQuestionForm');
+  if (submitting) form.setAttribute("aria-busy", "true");
+  else form.removeAttribute("aria-busy");
+  $('#practiceSubmit').disabled = submitting;
+  $('#practicePrevious').disabled = submitting || activePracticeStepIndex === 0;
+  $('#practiceNext').disabled = submitting;
+  renderPracticeProgressState();
 }
 
 async function moveToPracticeStep(index, focusQuestion = false) {
@@ -3595,6 +3609,10 @@ window.addEventListener("hashchange", () => {
   updateRoute(focus);
 });
 window.addEventListener("popstate", () => updateRoute(true));
+window.addEventListener("pagehide", () => { void flushPracticeAutosave(); });
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") void flushPracticeAutosave();
+});
 window.addEventListener("online", updateConnectionStatus);
 window.addEventListener("offline", updateConnectionStatus);
 window.addEventListener("storage", (event) => {
@@ -3799,6 +3817,11 @@ $('#practiceBackToCases').addEventListener("click", () => { void showPracticeCas
 $('#practiceChooseAnother').addEventListener("click", () => { void showPracticeCaseChooser(true); });
 $('#practicePrevious').addEventListener("click", () => { void moveToPracticeStep(activePracticeStepIndex - 1, true); });
 $('#practiceNext').addEventListener("click", () => { void moveToPracticeStep(activePracticeStepIndex + 1, true); });
+$('#practiceAnswer').addEventListener("keydown", (event) => {
+  if (event.key !== "Enter" || (!event.metaKey && !event.ctrlKey)) return;
+  event.preventDefault();
+  $('#practiceQuestionForm').requestSubmit();
+});
 $('#practiceAnswer').addEventListener("input", () => {
   $('#practiceAnswer').removeAttribute("aria-invalid");
   $('#practiceAnswerError').hidden = true;
@@ -3818,12 +3841,18 @@ $('#practiceQuestionForm').addEventListener("submit", async (event) => {
     $('#practiceAnswer').focus();
     return;
   }
-  await flushPracticeAutosave();
-  const updated = await queuePracticeUpdate(progress.id, (current) => {
-    const timestamp = new Date().toISOString();
-    const withAnswer = onboardingApi.updatePracticeAnswer(current, question.id, answer, timestamp);
-    return onboardingApi.submitPracticeStep(withAnswer, question.id, timestamp);
-  });
+  setPracticeSubmitting(true);
+  let updated = null;
+  try {
+    await flushPracticeAutosave();
+    updated = await queuePracticeUpdate(progress.id, (current) => {
+      const timestamp = new Date().toISOString();
+      const withAnswer = onboardingApi.updatePracticeAnswer(current, question.id, answer, timestamp);
+      return onboardingApi.submitPracticeStep(withAnswer, question.id, timestamp);
+    });
+  } finally {
+    setPracticeSubmitting(false);
+  }
   if (!updated || activePracticeCaseId !== practiceCase.id) return;
   renderPracticeQuestion(false);
   window.setTimeout(() => $('#practiceInterpretationTitle').focus(), 0);
